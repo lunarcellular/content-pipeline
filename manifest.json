@@ -58814,6 +58814,24 @@
       "processedDate": "2026-11-29T09:45:35.468Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "e591bcac5607d0b45657ec716fd5c3167c8b9723b3894d35c8b900f7d7d5f829",
+      "title": "Shehbaz, Munir speak to first Pakistani in Earth orbit",
+      "sourceUrl": "https://gulfnews.com/world/asia/pakistan/shehbaz-munir-speak-to-first-pakistani-in-earth-orbit-1.500764968",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-29T11:30:55.232Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "fad317dfbe54bdee918b4981e4e5c39542f939e4321dfbeb8561e6450ad171a3",
+      "title": "Children of determination in Dubai to benefit from AI-powered classroom",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/dubai-children-of-determination-ai-powered-classroom-rashid-centre",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-11-29T11:30:57.641Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

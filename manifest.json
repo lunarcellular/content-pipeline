@@ -59174,6 +59174,24 @@
       "processedDate": "2026-11-30T14:15:43.180Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "8b4f459c613d4f6ffb5e20e73f60f7fa008dcf1e7f8463ded9a69a772df8d021",
+      "title": "Etihad Rail: 6 stations open, fares from Dh29, parking fees, facilities explained - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZFJzVG9CRE5xdzl5M01DT3hwYUdEdV9HLUx3T1FPN2trT3VxempLUFZVSWk0M29pOHJZU0x0aWJjNDBOd1c4c1c0UlNveWtJdFRfOV9XU3dZWUR3RXhKV2hxRm54WDJRd2dOa1Z0dHpKM0pLQzdEMEJEQ0lZcXJpSy02NHFpcnhhU0hwUnZueFZ6elRYQUoxSW5mb3hSUdIBpgFBVV95cUxPQ19YS1M0N0gtVTVSdXN3ZXBFSms5RWpTa3NSZ1ljX0owQ0FrWGJTajlqLVpLd2p2OHpONEFpelltWml1c2sxWHVqTkV5ZVhsZ1pvUVdETmtVMHZfc3pJUGNmZ3hwcUNWamMtRkFTbms3YWg1M0VWcFFHN3JDaHhTbXBGV1dvemtCM0R2TFpJdW9MUkNWdDRkYWhjWGtORjg2YVlwaWpn?oc=5",
+      "sourceName": "Khaleej Times Education (via Google News)",
+      "processedDate": "2026-11-30T14:45:40.634Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "4d1d4c867cfe6254c76502aff69504ebe6cd9219e9e1c52142f1bed346fa72b2",
+      "title": "Commemoration Day: A tribute to those who gave their lives serving the homeland",
+      "sourceUrl": "https://www.thenationalnews.com/opinion/editorial/2026/11/30/uae-commemoration-day-martyrs-day/",
+      "sourceName": "The National",
+      "processedDate": "2026-11-30T14:45:43.563Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

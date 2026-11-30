@@ -59084,6 +59084,24 @@
       "processedDate": "2026-11-30T12:30:51.768Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "6c9bef8689df0213d2e2e1dba03046ae4aed640f2cfcbbec3b6c99556a858d16",
+      "title": "UAE postpones collection of music licensing fees from businesses",
+      "sourceUrl": "https://gulfnews.com/business/markets/uae-postpones-collection-of-music-licensing-fees-from-businesses-1.500766312",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T12:45:40.695Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "02b1d4df39542a57c57cf3ea6c04b81ac0cbabcfb65824409ff334ea583e9e43",
+      "title": "Abu Dhabi Grand Prix: F1 boss Stefano Domenicali on why they were determined to race in the Gulf",
+      "sourceUrl": "https://www.thenationalnews.com/sport/f1/2026/11/30/abu-dhabi-grand-prix-f1-boss-stefano-domenicali-on-why-they-were-determined-to-race-in-the-gulf/",
+      "sourceName": "The National",
+      "processedDate": "2026-11-30T12:45:42.886Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

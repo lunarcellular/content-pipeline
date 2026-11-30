@@ -59021,6 +59021,24 @@
       "processedDate": "2026-11-30T10:45:37.302Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "be831e61257434a7ee393819cd50325812b4ca8aa94647a1699b4e9452ccd5d8",
+      "title": "UAE postpones start date for collection of music licensing fees",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-postpones-start-date-for-collection-of-music-licensing-fees",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-11-30T11:15:39.814Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "3886b222cf2f4b6aad26461604829dd6098c061401a82303a54cf343c3a940a8",
+      "title": "Gaza student wins legal fight against 'irrational' blocking of UK visa ",
+      "sourceUrl": "https://www.thenationalnews.com/news/uk/2026/11/30/gaza-student-wins-legal-fight-against-irrational-blocking-of-uk-visa/",
+      "sourceName": "The National",
+      "processedDate": "2026-11-30T11:15:42.083Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

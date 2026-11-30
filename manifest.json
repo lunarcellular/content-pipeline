@@ -58940,6 +58940,33 @@
       "processedDate": "2026-11-30T04:45:39.828Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b92899ed59d88a92be698a03c2b7d95d6457d06ce194a5b3735c1a00ae8d2b77",
+      "title": "Teenager walks again and returns to school after rare pain condition treated in Al Ain",
+      "sourceUrl": "https://gulfnews.com/uae/health/teenager-walks-again-and-returns-to-school-after-rare-pain-condition-treated-in-al-ain-1.500765666",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T05:00:50.445Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "df92fc661ff149bc88dfba360e53d6bb98064e194967491cd35170bdb009145b",
+      "title": "2-year-old dies during US dental procedure; parents sue clinic",
+      "sourceUrl": "https://gulfnews.com/world/2-year-old-dies-during-us-dental-procedure-parents-sue-clinic-1.500765665",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T05:00:52.411Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "5fc13a2aebeda85c25340c387f091d46bd79962f4bf6bf6c8ac699605e062589",
+      "title": "Emirati sisters turn love of horses into businesses as Al Ain hunting exhibition closes",
+      "sourceUrl": "https://gulfnews.com/uae/emirati-sisters-turn-love-of-horses-into-businesses-as-al-ain-hunting-exhibition-closes-1.500765656",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T05:00:54.492Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

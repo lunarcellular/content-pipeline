@@ -59039,6 +59039,24 @@
       "processedDate": "2026-11-30T11:15:42.083Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "1c0f272fcc6cc6aeff647482545411351318909cb08791db287ec03807d02352",
+      "title": "Mother, two children, grandmother found dead in Egypt in suspected gas leak",
+      "sourceUrl": "https://gulfnews.com/world/mena/mother-two-children-grandmother-found-dead-in-egypt-in-suspected-gas-leak-1.500766190",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T12:00:58.153Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "876044b7bf706e828b1cdc63e7ed5ca0762b1bb0527492c83f5b8c62044c2246",
+      "title": "Sorbonne University Abu Dhabi celebrates 20 years with record enrolment",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/11/30/sorbonne-university-abu-dhabi-celebrates-20-years-with-record-enrolment-and-strong-uae-france-ties/",
+      "sourceName": "The National",
+      "processedDate": "2026-11-30T12:01:00.305Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

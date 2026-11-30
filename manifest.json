@@ -58913,6 +58913,33 @@
       "processedDate": "2026-11-30T03:00:47.962Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "faa5cabf97bb32b3724d4fedd7575e9e749961547459c0c6869350a88a22c568",
+      "title": "UAE student develops iris scanner to protect falcons from theft and smuggling",
+      "sourceUrl": "https://gulfnews.com/uae/uae-student-develops-iris-scanner-to-protect-falcons-from-theft-and-smuggling-1.500765650",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T04:45:35.958Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "f178a25b63ce1154531b632409430e161e50fae51abfb3b55b638764437db151",
+      "title": "Teacher in 'cardiac arrest' after South Korea school stabbing",
+      "sourceUrl": "https://www.khaleejtimes.com/world/asia/south-korea-sejong-school-stabbing-teacher-cardiac-arrest",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-11-30T04:45:37.718Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "116714824a4b0bd1aa650ad936c93ce1818a869ddf8288ceb3d0435ec62ccc00",
+      "title": "Teacher in 'cardiac arrest' after South Korea school stabbing - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0NCWHphcDVyQklMVEVzVm5acERjYjNPeDRhLTBqR21KWFl1Zk1qbmVnTUprOHo5cjRWVWN4UjhhVHdZbW1Uc1FHaF9CV0NGZnFTb243RDRSR0YzTWlqcU1nR2VsR204aXRiRFpHM0pYZUVkZV9NekRaUFVZMHRoS0xBMHM1NkpLQXZKRnRsRW9aQzVDRFh0ajFLYzRDUQ?oc=5",
+      "sourceName": "Khaleej Times Schools (via Google News)",
+      "processedDate": "2026-11-30T04:45:39.828Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

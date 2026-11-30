@@ -58967,6 +58967,42 @@
       "processedDate": "2026-11-30T05:00:54.492Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "f21a1418bd2e0b62abd87ebc301df337f7dedce005a82efa71199cc39f72db67",
+      "title": "Teacher in 'cardiac arrest' after South Korea school stabbing",
+      "sourceUrl": "https://gulfnews.com/world/asia/teacher-in-cardiac-arrest-after-south-korea-school-stabbing-1.500765654",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T05:15:41.899Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "5f55e75ace1ee75d988eb2f25ecb8e22278c5272426b3c4e83beade85fbddd8d",
+      "title": "UAE President honours martyrs on Commemoration Day, calls sacrifices shared responsibility",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-president-martyrs-commemoration-day-sacrifices-shared-responsibility",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-11-30T05:15:45.002Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "e7f37f7cca47a8164dae422565f5bbb338c8bfc7a4fe84c6f34abdbdd543c86b",
+      "title": "When children flourish, extraordinary things happen",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/education/when-children-flourish-extraordinary-things-happen",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-11-30T05:15:46.913Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "05cdb1ebda711dcb5cc0b5f66f7887cf522de5b4107d30a845860d940a9c570e",
+      "title": "When children flourish, extraordinary things happen - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDZVYVVfZnVZdXZhdG1LREtlT2htS3JacUp3d2VTRmhYdmxEN3I5Yk55Z2UteTlPS1ZEYlhhMk5BZkVmZks1Z3lzWld3WEZhQm9MZUJrU01zZ3hhWDFOckZicXhmZzZYWEo1a3o3REZMeUNOd0hvRjJJVERaaXNnQnBIX2RfaHJaZC0xeVh0ODV1SzF4QnR6Zg?oc=5",
+      "sourceName": "Khaleej Times Schools (via Google News)",
+      "processedDate": "2026-11-30T05:15:49.175Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

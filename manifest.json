@@ -59066,6 +59066,24 @@
       "processedDate": "2026-11-30T12:15:41.141Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "9df0a0e1200007742e555eb40e9fde7bf3aa3c66c7b5919096bbcb262b31d1f9",
+      "title": "ESCP Business School and Al Rostamani Group celebrate the graduation of 150 students ",
+      "sourceUrl": "https://gulfnews.com/gn-focus/company-news/escp-business-school-and-al-rostamani-group-celebrate-the-graduation-of-150-students-1.500766263",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T12:30:49.460Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "43306edd4b44cf8d89b317f60e502e9c19879e22da47c0cbdacba8c799c33375",
+      "title": "UAE delays plans to charge businesses fees for playing copyrighted music",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/11/30/uae-delays-plans-to-charge-businesses-fees-for-playing-copyrighted-music/",
+      "sourceName": "The National",
+      "processedDate": "2026-11-30T12:30:51.768Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

@@ -58877,6 +58877,33 @@
       "processedDate": "2026-11-29T19:45:39.109Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "fbc452686b34d0c57917cc077e68d784e85100efe8d9494a90610d0f2a8068e3",
+      "title": "'Jaddu Bhai MBBS': Vaibhav Sooryavanshi's hilarious Instagram story for Ravindra Jadeja goes viral",
+      "sourceUrl": "https://gulfnews.com/sport/cricket/jaddu-bhai-mbbs-vaibhav-sooryavanshis-hilarious-instagram-story-for-ravindra-jadeja-goes-viral-1.500765449",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-11-30T02:53:17.355Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "fbf51771d74a39c6a88208976fede112554f5ad32e8180c612ff3fbd9ca713b4",
+      "title": "Etihad Rail: 6 stations open, fares from Dh29, parking fees, facilities explained",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/etihad-rail-new-stations-fares-parking-fees-facilities-abu-dhabi",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-11-30T02:53:19.529Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "fbf51771d74a39c6a88208976fede112554f5ad32e8180c612ff3fbd9ca713b4",
+      "title": "Etihad Rail: 6 stations open, fares from Dh29, parking fees, facilities explained",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/etihad-rail-new-stations-fares-parking-fees-facilities-abu-dhabi",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-11-30T02:53:21.684Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

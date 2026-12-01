@@ -59390,6 +59390,24 @@
       "processedDate": "2026-12-01T10:45:50.864Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b7bb7318c03c9c94680d06bd5daea0457576554b08dc8375aaac85cce0c523fe",
+      "title": "Jordanian man kills wife and three children before taking his own life in Amman",
+      "sourceUrl": "https://gulfnews.com/world/mena/jordanian-man-kills-wife-and-three-children-before-taking-his-own-life-in-amman-1.500767484",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-01T11:30:44.875Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "d5fbf78bd3802f0b0e7c837a5b58ad45696b52945141147cb4845482d03c15b4",
+      "title": "Al Ain hunting exhibition draws 124,490 visitors as 2027 dates confirmed",
+      "sourceUrl": "https://gulfnews.com/uae/abu-dhabi/al-ain-hunting-exhibition-draws-124490-visitors-as-2027-dates-confirmed-1.500767487",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-01T11:30:47.074Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

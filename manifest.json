@@ -59336,6 +59336,24 @@
       "processedDate": "2026-12-01T09:00:49.860Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "ec3f6376c81dc38ad9fc17232fa84d4f3279d9edcc76e4985a78ca6fc976073b",
+      "title": "Over 1,000 nursery children reimagine the UAE through the art of Abdul Qader Al Rais",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/nursery-children-reimagine-uae-through-abdul-qader-al-rais-art",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-01T10:15:39.528Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "ec3f6376c81dc38ad9fc17232fa84d4f3279d9edcc76e4985a78ca6fc976073b",
+      "title": "Over 1,000 nursery children reimagine the UAE through the art of Abdul Qader Al Rais",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/nursery-children-reimagine-uae-through-abdul-qader-al-rais-art",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-01T10:15:41.501Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

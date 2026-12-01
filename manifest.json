@@ -59507,6 +59507,24 @@
       "processedDate": "2026-12-01T15:01:07.444Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "f541a5044e1096eda45f9fd2ffcce017fc0abedff3e54b2315ddd232649316c9",
+      "title": "UN chief calls US February attack on Iran 'miscalculation', says deal possible",
+      "sourceUrl": "https://www.khaleejtimes.com/world/un-chief-calls-us-february-attack-iran-miscalculation",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-01T16:00:56.703Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "87aaec8b4af4be7e5b17eab7fba0e5509d9bb496041af32e17288f0e9ff4daf1",
+      "title": "'UAE society stands as a unique example of solidarity, social responsibility and mutual respect'",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/01/uae-national-day-sheikh-mohamed-full-text-message-emirati-eid-al-etihad/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-01T16:00:59.392Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

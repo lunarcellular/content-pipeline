@@ -59354,6 +59354,42 @@
       "processedDate": "2026-12-01T10:15:41.501Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "462e2ec9852c1a5aa7ba4ddc71736e0a0d40674c34a3a7e36166495d9aaebd57",
+      "title": "Israel committed war crimes, lethal drone strikes in Lebanon, UN investigation says",
+      "sourceUrl": "https://www.khaleejtimes.com/world/mena/israel-committed-war-crimes-lebanon-un-investigation",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-01T10:45:44.306Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "e2714af8f2b3b8750f7731beb8b671930a76394d8d8e7b17f582b59c401182d7",
+      "title": "Over 1,000 nursery children reimagine the UAE through the art of Abdul Qader Al Rais - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGYtczdNbEw0U1d0SWRIODVBdnNWUVZ1Q3dqYy0tMG1ndnptWEdBNUU5cHl2VFBYeE5HRnlNV2ZvZW9zODV0NVZVYlVzdEQxMS1iUzRJRHdxZS1kMGo3ZGNGTE9OeFNWbkZadlR1cEVXckxzRWxtc011eUxYTnR6ZXViWHpxR1hnSWNVYmtaY1FldFhqQnNNTjJMMNIBowFBVV95cUxPU2dNbFpHektCME1mUlRsQkVFZ2V1NmlBdksxSTVIVm54YVpuM3pPSVdaaGw0c0tlY3JkbWFSUXdlLWg4MDJrRDlmWnd4NWhBYzJrd29GT29zWFR1VXZ3VUxmTnl2anlMZUs3QkRsT1ZTcGNwYXlBNXRTd0xTU3VNcWFJWWF6b2pUQjF1WkNEMjBvQlhlQmEwbnFnRHpUektjblIw?oc=5",
+      "sourceName": "Khaleej Times Education (via Google News)",
+      "processedDate": "2026-12-01T10:45:46.364Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "9283fddcb5af1c27f0e60142c070c0f6b0acebb9949dc8c44fcb34e2b1a158fc",
+      "title": "Sheikh Mansour speaks of 'great pride' at Emiratis in the private sector",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/01/sheikh-mansour-speaks-of-great-pride-at-emiratis-in-the-private-sector/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-01T10:45:48.665Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "5ff2281ee72bb5378592628ce8fd94ab72cbcd0c81a4b5636bb29664e4ab25d6",
+      "title": "Residents encouraged to celebrate Eid Al Etihad safely and responsibly by Abu Dhabi Police",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/01/residents-encouraged-to-celebrate-eid-al-etihad-safely-and-responsibly-by-abu-dhabi-police/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-01T10:45:50.864Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

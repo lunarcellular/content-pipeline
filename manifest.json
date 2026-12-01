@@ -59444,6 +59444,24 @@
       "processedDate": "2026-12-01T12:45:43.037Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "d7aed8abcd5a6fd246a1e0f124d7424722ff55763798bd91920e712a2a4476b3",
+      "title": "Minerva Virtual Academy joins BSME, pioneering online British education in Middle East - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdEc0aVJvdVZfVFFiZHhVRE1GMDR1ajFqRzhsTkdpdVlLcTVWNGcwMzVkQXY0c2xEYkpGOXpjNFdzYzlCaGg4N25veWR5OFp0NjMtWW9MSFp2Y3BfZmRvMS1jVl9LMHlPRl9BZnM0MTJVR0VvX3FmanZXb2NCVHVHUG1BZUtZNGszdktZX2cxQndjYjRZWnJMM3FTZU5hcnkxLXQ1R3c0MnVvU1lDVDZjV2NyQUpfb3JzVlRaUnZHMmdGOXF5WGJ1Y2tGb2lRd0J5bHZyS1RLc9IB6gFBVV95cUxOckhsdzd2ZW94ZGZQY19nTC1kYnI2dDRMUlRNLWFFNkZES1NxbTRTQk5ETFFBa0w1Ym42cUpWNUc3ek9lRXJhNk0ydUxmRjRocWtCNjRUUmdpNHJBeWdFRjFSQk5tcXpnbjVCRUE4SWpobFVnY1pka2lXQlV1eGdDNENMVWdUZ3dCaU1kSmhaVlp5RXhha0txOXRtSEEyTm9ldzhhaGJreXhCaEJxVG82Rm9xT3otdXA5NVZURVRLOXJWTnpmdG5zUk1lQVlxR3dhZ3ZjeVJHaDBNZ0k4enI5Tkg2Q0dCZkR4T2c?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-01T13:00:52.256Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "8572dfae95d2158cc7ad5b7b474a2ee202c1e89627fa71780378be4bd182ccd1",
+      "title": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
+      "sourceUrl": "https://www.khaleejtimes.com/world/mena/israel-eisenkot-speaks-to-trump",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-01T13:00:54.792Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

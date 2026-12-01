@@ -59246,6 +59246,24 @@
       "processedDate": "2026-11-30T18:30:49.566Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "f3b33457ea5c6ce15365401b620e7e8416cd3734d6c6fb7b8f72758c131a6de1",
+      "title": "Fujairah Police assess risks as Dibba port opens",
+      "sourceUrl": "https://gulfnews.com/uae/fujairah/fujairah-police-assess-risks-as-dibba-port-opens-1.500766823",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-01T03:00:58.820Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "648a6de6113084a39011aec4eed3bccaa4c734ed1f1947126f020cc905c82ac8",
+      "title": "UN Secretary General race: Grynspan stays ahead in 10th straw poll and Nusseibeh gains veto-power backing",
+      "sourceUrl": "https://www.thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-01T03:01:02.182Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

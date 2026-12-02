@@ -59768,6 +59768,24 @@
       "processedDate": "2026-12-02T09:15:48.902Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "e8ef45e40f82f1af1987e974153a1f72ade7f7b6c41b8419a405b69365f20b46",
+      "title": "Chinese cuisine added to UNESCO's intangible cultural heritage list",
+      "sourceUrl": "https://gulfnews.com/world/asia/chinese-cuisine-added-to-unescos-intangible-cultural-heritage-list-1.500768765",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-02T09:30:50.518Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "55371c76a8380cd0d6432b59b9644dcd1a6e3721c3084d0aa1fded52ee946266",
+      "title": "JSS Schools: Building tomorrow's UAE, one learner at a time",
+      "sourceUrl": "https://www.khaleejtimes.com/supplements/jss-schools-building-tomorrows-uae-one-learner-at-a-time",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-02T09:30:52.719Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

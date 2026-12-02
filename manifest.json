@@ -59678,6 +59678,33 @@
       "processedDate": "2026-12-02T06:45:46.721Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b862236ee27d702cd15a42300c700d6f2d94ddeba69b796e1f7a71551dda1851",
+      "title": "Google faces class action lawsuit from US parents over use of AI in schools",
+      "sourceUrl": "https://gulfnews.com/technology/google-faces-class-action-lawsuit-from-us-parents-over-use-of-ai-in-schools-1.500768580",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-02T07:00:46.599Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "05deca9bfec4d02a7edc3e805915d167082a304df615aac9aa6299bc3ccefc87",
+      "title": "Google faces class action lawsuit from US parents over use of AI in schools - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTY1c1JrM0t1Y3B4TWNxWTBEcGVJM21vQVpPR1lBVW44RDFFOWhfd2VQUExwdFhZM0JneDVNODBEWTg4UUc4Z3FwbmF5OE1GekJpUE1iQzBEbV9oOGJzdnBXdy1rbU1pOElMLXdVdV80YW5MbDJqYnkybGx1bzY2bGVtMzFGeFJ2NWFCcmZFT210dEhUR0lVZkpxVWg0UUpUck50NDdfaTFxSXpjOVlIVjBjX3ZTSDE5RWhN0gHLAUFVX3lxTE05U2JWb3djSmxBcG5iRDc5ZkNJOV82eFVaR25tVkgyR200OHlCS2Zwa3JEMmFiRjktQmEwS3UtbUpCYmlpbGs4OWEzUUlIWXVkcThzQmZDY0FudVBhWHY2cTdmemE0UmFERGFTOWlqR202S0JsMVBtVXNWaXVLR3ZJWDREbjFZVTVsRWhlQWtvNEJpTHdzM1lNQVhZS1pMT2J0ZHpIc2p1SUtQZHVYYTFsdGtjZkhiMko4akxKbDZuUWlLamdZeTV2ZlFn?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-02T07:00:49.171Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "05deca9bfec4d02a7edc3e805915d167082a304df615aac9aa6299bc3ccefc87",
+      "title": "Google faces class action lawsuit from US parents over use of AI in schools - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTY1c1JrM0t1Y3B4TWNxWTBEcGVJM21vQVpPR1lBVW44RDFFOWhfd2VQUExwdFhZM0JneDVNODBEWTg4UUc4Z3FwbmF5OE1GekJpUE1iQzBEbV9oOGJzdnBXdy1rbU1pOElMLXdVdV80YW5MbDJqYnkybGx1bzY2bGVtMzFGeFJ2NWFCcmZFT210dEhUR0lVZkpxVWg0UUpUck50NDdfaTFxSXpjOVlIVjBjX3ZTSDE5RWhN0gHLAUFVX3lxTE05U2JWb3djSmxBcG5iRDc5ZkNJOV82eFVaR25tVkgyR200OHlCS2Zwa3JEMmFiRjktQmEwS3UtbUpCYmlpbGs4OWEzUUlIWXVkcThzQmZDY0FudVBhWHY2cTdmemE0UmFERGFTOWlqR202S0JsMVBtVXNWaXVLR3ZJWDREbjFZVTVsRWhlQWtvNEJpTHdzM1lNQVhZS1pMT2J0ZHpIc2p1SUtQZHVYYTFsdGtjZkhiMko4akxKbDZuUWlLamdZeTV2ZlFn?oc=5",
+      "sourceName": "Gulf News Schools (via Google News)",
+      "processedDate": "2026-12-02T07:00:51.558Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

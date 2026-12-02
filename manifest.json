@@ -59759,6 +59759,15 @@
       "processedDate": "2026-12-02T08:45:48.491Z",
       "relevant": true,
       "outputFile": null
+    },
+    {
+      "urlHash": "f242610f44cfdf31acb61bb112d75a48149f2afd4ee10144a95929caf4d9e3ca",
+      "title": "Long-term UAE residents carry Emirati values with them over borders",
+      "sourceUrl": "https://www.thenationalnews.com/opinion/comment/2026/12/02/uae-eid-al-etihad-national-day-abu-dhabi/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-02T09:15:48.902Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

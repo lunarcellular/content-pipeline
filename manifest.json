@@ -59570,6 +59570,33 @@
       "processedDate": "2026-12-01T19:15:46.394Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "ae8611ff6420d013a22694f805fe351d1785c5e04f7c33edfde308dfe0015642",
+      "title": "Michael Caine dies at 93: Christopher Nolan remembers his 'lucky charm' as Hollywood pays tribute",
+      "sourceUrl": "https://gulfnews.com/entertainment/michael-caine-dies-at-93-christopher-nolan-remembers-his-lucky-charm-as-hollywood-pays-tribute-1.500768349",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-02T03:00:50.693Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "884ae22241f3ad45a3e38d738db53b8b3b010f6dca270b9911b06f45e7b73e17",
+      "title": "Meet the Indian expat student who unknowingly became a UAE hospital poster boy",
+      "sourceUrl": "https://gulfnews.com/uae/meet-the-indian-expat-student-who-unknowingly-became-a-uae-hospital-poster-boy-1.500767901",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-02T03:00:53.652Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "d773fa53865b51b985bddb77b7a872f3927828e5dda4395e3d9f3b94e00f818a",
+      "title": "From smartphones to short films: How Gen Z learn filmmaking beyond classroom",
+      "sourceUrl": "https://www.khaleejtimes.com/business/tech/from-smartphones-to-short-films-how-gen-z-learn-filmmaking-beyond-the-classroom",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-02T03:00:56.025Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

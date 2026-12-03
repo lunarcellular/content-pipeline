@@ -60020,6 +60020,24 @@
       "processedDate": "2026-12-03T11:15:42.643Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "3ed87bc9dd3b89947c31eeb8a082fb33706836e06aac3a01c225153af3a11b5d",
+      "title": "Salik makes toll fee exemption services easier for People of Determination",
+      "sourceUrl": "https://gulfnews.com/uae/transport/salik-makes-toll-fee-exemption-services-easier-for-people-of-determination-1.500770062",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-03T12:00:56.993Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "a039e603b75d84b20ff288be5288d5b6321bc8112efc77c49d0a30662ec5441f",
+      "title": "Iraqi diplomat arrested in child solicitation sting in Texas ",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/03/iraqi-diplomat-arrested-in-child-solicitation-sting-in-texas/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-03T12:00:59.208Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

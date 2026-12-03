@@ -59912,6 +59912,24 @@
       "processedDate": "2026-12-03T04:00:47.344Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "0c707c02a0ada9dc5d037bda19a48378873c272b848c43f6effc6ea340781102",
+      "title": "South Korea top court upholds ex-first lady's 5-year-term in jobs-for-gifts case",
+      "sourceUrl": "https://www.khaleejtimes.com/world/asia/south-korea-top-court-upholds-ex-first-ladys-5-year-term-in-jobs-for-gifts-case",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-03T04:15:39.893Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "418abff13df53fea2c8d74336f85f69061644da0c0f698a3811b4c3bacbfe9af",
+      "title": "Accessibility is part of Abu Dhabi’s DNA",
+      "sourceUrl": "https://www.thenationalnews.com/opinion/comment/2026/12/03/disabilities-people-of-determination-abu-dhabi-uae/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-03T04:15:42.042Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

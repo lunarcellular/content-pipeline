@@ -60110,6 +60110,15 @@
       "processedDate": "2026-12-03T16:15:44.195Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "15d0f2346097134042a0057bc3a4996a94a9836ccb3c95478508430ea5623720",
+      "title": "Nvidia CEO Jensen Huang acknowledges AI chip smuggling to China, denies deliberate involvement",
+      "sourceUrl": "https://gulfnews.com/world/americas/nvidia-ceo-jensen-huang-acknowledges-ai-chip-smuggling-to-china-denies-deliberate-involvement-1.500770517",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-03T16:45:38.638Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

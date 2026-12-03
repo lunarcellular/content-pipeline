@@ -60083,6 +60083,24 @@
       "processedDate": "2026-12-03T15:30:59.919Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "11772a2c6be262568625208fe4c828db4a756f4e0602429415472c92b30e112a",
+      "title": "Al Dhaid Honey Festival opens with 84 exhibitors, marking 20% growth in participation",
+      "sourceUrl": "https://gulfnews.com/business/markets/al-dhaid-honey-festival-opens-with-84-exhibitors-marking-20-growth-in-participation-1.500770395",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-03T16:00:55.613Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "0ef2d454c9a7ee55cf5005e8afa498c7c4facbc1a56a0426d5fdf8a12f62ce14",
+      "title": "Prince Harry denied UK police protection again after returning with Meghan and children",
+      "sourceUrl": "https://gulfnews.com/world/europe/prince-harry-denied-uk-police-protection-again-after-returning-with-meghan-and-children-1.500770021",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-03T16:00:57.651Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

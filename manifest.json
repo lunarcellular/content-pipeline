@@ -59984,6 +59984,33 @@
       "processedDate": "2026-12-03T09:00:45.649Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "9af40a97fe2bad4a3e9d7c8c0326d375eb11172a580d7d4bbbf427b80b011dbc",
+      "title": "Eid Al Etihad: How an Emirati artist draws on childhood memories to tell the UAE’s story",
+      "sourceUrl": "https://gulfnews.com/uae/eid-al-etihad-how-an-emirati-artist-draws-on-childhood-memories-to-tell-the-uaes-story-1.500769904",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-03T09:15:38.860Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "4bc3f44dddd196776e6dd4da02e253ddd7d9566a7a25b12d2f048cd2c9cf1601",
+      "title": "Teacher found dead in wardrobe days after wedding in India; husband, in-laws held over suspected dowry death",
+      "sourceUrl": "https://gulfnews.com/world/asia/india/teacher-found-dead-in-wardrobe-days-after-wedding-in-india-husband-in-laws-held-over-suspected-dowry-death-1.500769463",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-03T09:15:41.139Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "183da73bc1b070abd519d0b96ff85ea767247ec86ee6a5b9ff75721f590fe44f",
+      "title": "Dubai’s Salik to renew exemptions automatically for people of determination",
+      "sourceUrl": "https://www.khaleejtimes.com/business/dubais-salik-to-renew-exemptions-automatically-for-people-of-determination",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-03T09:15:43.808Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

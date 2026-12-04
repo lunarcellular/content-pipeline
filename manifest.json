@@ -60245,6 +60245,15 @@
       "processedDate": "2026-12-04T11:01:01.206Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "6b1e5c63f56fdd0f9dca8a3c6c6206cf4871c451b106abffe5c642ddcfc0bda5",
+      "title": "South Korea cuts ex-president Yoon Suk Yeol's jail term for drone flights to North",
+      "sourceUrl": "https://www.khaleejtimes.com/world/asia/south-korea-cuts-ex-president-yoon-suk-yeol-jail-term-drone-flights-to-north",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-04T11:45:50.027Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

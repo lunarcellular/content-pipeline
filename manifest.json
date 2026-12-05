@@ -60317,6 +60317,60 @@
       "processedDate": "2026-12-04T18:00:53.361Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "0a26c3006f090f234a1cf80029ca426b2c6af4823843edbb2f6818d8fb4f8982",
+      "title": "UAE weather: NCM forecasts four days of cloudy skies, fog and possible rainfall",
+      "sourceUrl": "https://gulfnews.com/uae/weather/uae-weather-ncm-forecasts-four-days-of-cloudy-skies-fog-and-possible-rainfall-1.500771794",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-05T03:00:51.911Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "1b7e9d65c180408ec169e70520f14adbba4d9db163e3e3388cf4737d0973ea43",
+      "title": "The sky held it, the earth remembered: 3 South Asian artists on ecological loss at Dubai exhibition ",
+      "sourceUrl": "https://gulfnews.com/lifestyle/the-sky-held-it-the-earth-remembered-3-south-asian-artists-on-ecological-loss-at-dubai-exhibition-1.500771651",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-05T03:00:54.072Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "bcf168358f9cfef95ad43332717d6f6cb95eb8d15af8b61703a4fdb3fc0ef73a",
+      "title": "Some UAE parents relocate temporarily to UK to ease children's transition to boarding schools",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-parents-temporarily-moving-uk-ease-kids-boarding-school-transition",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-05T03:00:56.024Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "6bb517c476dd6b1744e6f708ef82524b67ae89bd7a25f3037c2c675d97521e23",
+      "title": "Gitex Global 2026: Dates, venue, tickets, exhibitors; everything visitors need to know",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/dubai-gitex-global-2026-dates-venue-everything-need-to-know",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-05T03:00:58.342Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "bcf168358f9cfef95ad43332717d6f6cb95eb8d15af8b61703a4fdb3fc0ef73a",
+      "title": "Some UAE parents relocate temporarily to UK to ease children's transition to boarding schools",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-parents-temporarily-moving-uk-ease-kids-boarding-school-transition",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-05T03:01:00.507Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "55281d62b67c6927ac3e3bd443b2e05dc8f32d14d77d8ad34babb9bfac3e0881",
+      "title": "Stronger rules on booster seats could cut child injury rates, experts say",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/05/stronger-rules-on-booster-seats-could-cut-child-injury-rates-experts-say/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-05T03:01:02.708Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

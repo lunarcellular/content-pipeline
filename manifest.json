@@ -60452,6 +60452,24 @@
       "processedDate": "2026-12-06T11:00:51.813Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "839a4fa805f091faeffb80c7c96feb218e9f77bf90d04c102406268d259fbcb7",
+      "title": "Saudi crash: UAE-based family awaits police clearance to bury three children, domestic worker",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/saudi-crash-uae-family-police-clearance-bury-children-domestic-worker",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-06T13:15:37.673Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "839a4fa805f091faeffb80c7c96feb218e9f77bf90d04c102406268d259fbcb7",
+      "title": "Saudi crash: UAE-based family awaits police clearance to bury three children, domestic worker",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/saudi-crash-uae-family-police-clearance-bury-children-domestic-worker",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-06T13:15:39.823Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

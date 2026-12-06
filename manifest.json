@@ -60416,6 +60416,24 @@
       "processedDate": "2026-12-05T17:30:45.611Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "7f0b1777b01d0180baa6c1bc3ece911c9771067498a4506fbec26f132eb7bc5f",
+      "title": "UAE weather: Rain possible on Tuesday and Wednesday, temperatures set to drop",
+      "sourceUrl": "https://gulfnews.com/uae/weather/uae-weather-rain-possible-on-tuesday-and-wednesday-temperatures-set-to-drop-1.500772701",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-06T03:00:49.683Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "3aa6f63bcf617afaace4db36518a14fab460fed516a648f381caecea7942a27b",
+      "title": "Abu Dhabi private schools step up training to meet target of 2,000 Emirati teachers",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/06/abu-dhabi-private-schools-step-up-training-to-meet-target-of-2000-emirati-teachers/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-06T03:00:51.378Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

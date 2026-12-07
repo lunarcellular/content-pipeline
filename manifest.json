@@ -60650,6 +60650,33 @@
       "processedDate": "2026-12-07T14:15:49.649Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "193a7c620003c16ebdf1bc947d0ff2b911fc8798fa675bcd944c7520e56dee44",
+      "title": "Gold bars, Bali holidays, zero DLD fees: Dubai homebuyers get their own 'Black Friday'",
+      "sourceUrl": "https://gulfnews.com/business/company-releases/gold-bars-bali-holidays-zero-dld-fees-dubai-homebuyers-get-their-own-black-friday-1.500774501",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-07T14:45:43.180Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "41f7d8e8fd2c6ab107df4830054c9a78c38f48a139a4a319277ed41633d74fa7",
+      "title": "DIB’s Emirates Islamic acquisition credit positive, deposit base to strengthen: Moody’s",
+      "sourceUrl": "https://www.khaleejtimes.com/business/dibs-emirates-islamic-acquisition-credit-positive-deposit-base-to-strengthen-moodys",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-07T14:45:45.656Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "f68d3f325020c0e840e94b0926e301c9aebb7c827ba20a264746ca87d5a6f3e2",
+      "title": "No queues, forms: How Abu Dhabi plans to make government 'invisible' by 2027",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/abu-dhabi-ai-native-invisible-government-by-2027-gitex-global",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-07T14:45:48.167Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

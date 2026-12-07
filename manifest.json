@@ -60578,6 +60578,24 @@
       "processedDate": "2026-12-07T04:45:36.418Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "30b53db858b87fa1ccc1cc011774ab39fde50c4ed66103781f68d493a91d4438",
+      "title": "KUEC appoints Ali Nimer as CEO of Ankabut to advance sovereign AI for UAE education and research",
+      "sourceUrl": "https://gulfnews.com/business/corporate-news/kuec-appoints-ali-nimer-as-ceo-of-ankabut-to-advance-sovereign-ai-for-uae-education-and-research-1.500773779",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-07T06:30:43.169Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "3ae72d423b20134ab1f0d86af4ea56a14d89d50ffbaf082c700eec8a43c8dbdd",
+      "title": "GITEX 2026: UAE AI minister warns speed of adoption will determine economic winners",
+      "sourceUrl": "https://gulfnews.com/uae/dubai/gitex-2026-uae-ai-minister-warns-speed-of-adoption-will-determine-economic-winners-1.500773787",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-07T06:30:45.237Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

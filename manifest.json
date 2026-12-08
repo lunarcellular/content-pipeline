@@ -60713,6 +60713,51 @@
       "processedDate": "2026-12-07T17:45:42.656Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "c8038bbd61f87ca420398edaccdecc94f806bb533a48f8bfc5be554a0f736ad3",
+      "title": "The Vault Storage opens in Dubai, bringing storage, moving and flexible workspace together",
+      "sourceUrl": "https://gulfnews.com/business/corporate-news/the-vault-storage-opens-in-dubai-bringing-storage-moving-and-flexible-workspace-together-1.500774457",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-08T03:00:50.644Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "33d3e4dacdf75626e11f378683d56fd851da965b70e6795ece5020cf8744fae6",
+      "title": "Vaibhav Sooryavanshi shares special moment with Telugu superstar Ram Charan as both win NDTV Indian of the Year awards",
+      "sourceUrl": "https://gulfnews.com/sport/cricket/vaibhav-sooryavanshi-shares-special-moment-with-telugu-superstar-ram-charan-as-both-win-ndtv-indian-of-the-year-awards-1.500774774",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-08T03:00:53.408Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "4f738149ba2e705ec7c79ddf553541c06acd941d02622e80dc7e359ea7297d26",
+      "title": "Abu Dhabi court upholds alternating-week custody despite child's young age",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/abu-dhabi-court-upholds-alternating-week-custody-three-year-old-child",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-08T03:00:55.670Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "4f738149ba2e705ec7c79ddf553541c06acd941d02622e80dc7e359ea7297d26",
+      "title": "Abu Dhabi court upholds alternating-week custody despite child's young age",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/abu-dhabi-court-upholds-alternating-week-custody-three-year-old-child",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-08T03:00:57.529Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "8ac1d863212f9aae980b6d8150bfeac422150218fb651505ad656a7fad271615",
+      "title": "Pentagon drops ‘friendly fire’ term after US fighter jet mistakenly shot down",
+      "sourceUrl": "https://www.thenationalnews.com/news/us/2026/12/07/friendly-fire-pentagon-f-16/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-08T03:01:00.448Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

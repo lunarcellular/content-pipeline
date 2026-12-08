@@ -60803,6 +60803,15 @@
       "processedDate": "2026-12-08T07:00:50.152Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "f6e5638d126ce468118a9e029f5553b053846bb22ca4c7b4040dc2d72da360bf",
+      "title": "Nestle probing possible cyberattack after hackers demand $80-million ransom",
+      "sourceUrl": "https://www.khaleejtimes.com/business/tech/nestle-probing-possible-cyberattack-hackers-demand-80-million",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-08T07:15:39.349Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

@@ -60830,6 +60830,24 @@
       "processedDate": "2026-12-08T08:15:40.742Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "54614ab59fd3928597b132d595b82854d5b22959f39b92916725a5d9c35d003d",
+      "title": "UAE-US AI Campus: Construction of first 200MW completed, commissioning phase begins",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-us-ai-campus-construction-of-first-200mw-completed-commissioning-phase-begins",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-08T09:00:51.108Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "54614ab59fd3928597b132d595b82854d5b22959f39b92916725a5d9c35d003d",
+      "title": "UAE-US AI Campus: Construction of first 200MW completed, commissioning phase begins",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-us-ai-campus-construction-of-first-200mw-completed-commissioning-phase-begins",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-08T09:00:53.414Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

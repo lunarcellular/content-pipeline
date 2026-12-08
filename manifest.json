@@ -60875,6 +60875,24 @@
       "processedDate": "2026-12-08T12:00:56.805Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "9355d9bbd8461ab6113ae4423d0aa9f648233c8822509f81371ab28680a50330",
+      "title": "Abu Dhabi schools introduce National Identity model across 52 campuses",
+      "sourceUrl": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-schools-introduce-national-identity-model-across-52-campuses-1.500775588",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-08T12:32:18.304Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-08-abu-dhabi-schools-national-identity-model.md"
+    },
+    {
+      "urlHash": "78db7b503be3eaf30139202163fab53a8a04b598201335cde083ad2f0e9b0779",
+      "title": "Abu Dhabi schools introduce National Identity model across 52 campuses - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0NDbXJJMHhVZWdfZjJGWlBDcTdxTWJKc01EalRURlpaNmJqUEVGUHlYNXhhU2VHLXdhX2VjeEViQmU0U0RzcFljaG5JYW1sWFFkNmlScHZ3cFN3cXE0NW9ub09VVUtFTXFpZDJOek45bEVUb0s5VzBKbnB4Rmw2ejdQeVhuYl9CSmlWRi1ZNlBlcDQ0ajRva0huZm1heVdNa2I0djZvQlJHYVpLUklzalVWcjM2VEJD0gHLAUFVX3lxTE1lczktcVlYRVF3djgwY2s2ZmZPclk1QkkyU3FmY1JZSS0xQkNRNkFnSmN0TE9pUDAwWEExd2dnMFVTSld4VllLNWd4WUVsUks5OFBlVXktQnpSRGFlVzc4TXRQM1F2blMtbGR1dkMwVFhYLW9jTENIN3N1cnhNZVdUbVpRaGtQWnJMMTB4NlVjMU91OGRtaW1UWlhTSWxaLW95TFdDbi1IUFlCT3IxZkstQ3dXRUdpSHJ2VG5oRlg5U3M1Z25XYk50Tmd3?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-08T12:32:18.305Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-08-abu-dhabi-schools-national-identity-model.md"
     }
   ]
 }

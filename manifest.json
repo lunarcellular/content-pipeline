@@ -61082,6 +61082,24 @@
       "processedDate": "2026-12-09T08:00:51.217Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "5d26e96f503c1eea10fc25fc870c478e17f2de1dad64d313494773ca9b994737",
+      "title": "Zero-second baggage checks: Dubai Customs plans gate-free inspections at airport",
+      "sourceUrl": "https://gulfnews.com/uae/dubai/zero-second-baggage-checks-dubai-customs-plans-gate-free-inspections-at-airport-1.500776758",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-09T08:45:39.982Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "7df30c3e94579c105f2b43b1f70a1833e0b3f0cccbce542b12ef25a183b15a31",
+      "title": "Saudi Umrah crash: 3 Ajman-based children, domestic worker laid to rest in Medina",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/saudi-umrah-crash-victims-laid-to-rest-medina",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-09T08:45:42.688Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

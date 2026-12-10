@@ -61397,6 +61397,24 @@
       "processedDate": "2026-12-10T11:00:56.744Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "5e9512a6f2f5fd5bfa63c169af4e1786c0d1d8f6a147a62c49cf07a7966e1c13",
+      "title": "Libyan radio presenter dies after collapsing during live broadcast",
+      "sourceUrl": "https://gulfnews.com/world/mena/libyan-radio-presenter-dies-after-collapsing-during-live-broadcast-1.500778630",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-10T12:15:44.731Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "0d2724508240da834688b35888972ce69c646f6e744287b4d4000f6529d7daa6",
+      "title": "NBA champion Tristan Thompson takes to the court with children in Dubai",
+      "sourceUrl": "https://gulfnews.com/uae/dubai/nba-champion-tristan-thompson-takes-to-the-court-with-children-in-dubai-1.500778643",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-10T12:15:47.512Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

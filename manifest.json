@@ -61505,6 +61505,24 @@
       "processedDate": "2026-12-10T19:00:51.178Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "786124d803f31911ea851ed3b5a88f61fab9950713b93cd522a25d50bb75c986",
+      "title": "Beyond the classroom: How music and arts can shape a child’s growth this winter",
+      "sourceUrl": "https://gulfnews.com/business/corporate-news/beyond-the-classroom-how-music-and-arts-can-shape-a-childs-growth-this-winter-1.500776961",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-11T03:00:55.115Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "92748404d53c7d820bf29d47a9016ae2605ac774de4cb2b77408f953465a89c1",
+      "title": "Jensen Huang 'takes responsibility' for controversy surrounding Nvidia and export laws",
+      "sourceUrl": "https://www.thenationalnews.com/future/technology/2026/12/10/jensen-huang-hearing-testimony-congress/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-11T03:00:56.994Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

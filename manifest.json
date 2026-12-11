@@ -61658,6 +61658,24 @@
       "processedDate": "2026-12-11T12:00:50.791Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b2e638820aa970cacf017ebeae518a49c3221c651492e52121e38d985fcbcd0d",
+      "title": "Kuwait Airways to resume transit services at Terminal 4 from December 14",
+      "sourceUrl": "https://gulfnews.com/business/aviation/kuwait-airways-to-resume-transit-services-at-terminal-4-from-december-14-1.500780318",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-11T13:15:38.003Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "9efc7d51b9aa5c11d5a9ab7423e5e24d7e95e12f73ac97cd09df7cdaff141cc4",
+      "title": "Melodica music academy announces two-week winter music programme for children across the UAE",
+      "sourceUrl": "https://www.khaleejtimes.com/kt-network/melodica-music-academy-announces-two-week-winter-music-programme-for-children-across-the-uae",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-11T13:15:40.115Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

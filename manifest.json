@@ -61640,6 +61640,15 @@
       "processedDate": "2026-12-11T10:45:41.404Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "e338bb4a091f6262cb3a05b971eb6895a3ef2f26b0cd97dc796d9f7d40926926",
+      "title": "Prince Harry, Meghan, Modi and Sam Altman named in apparent passport data leak",
+      "sourceUrl": "https://gulfnews.com/technology/prince-harry-meghan-modi-and-sam-altman-named-in-apparent-passport-data-leak-1.500780135",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-11T11:15:37.147Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

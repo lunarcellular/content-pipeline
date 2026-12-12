@@ -61775,6 +61775,24 @@
       "processedDate": "2026-12-12T05:00:49.589Z",
       "relevant": true,
       "outputFile": null
+    },
+    {
+      "urlHash": "7cd8c94ba3165453517c59f4d0dda11c65b8140df4518ad29947531a555bb9e7",
+      "title": "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says",
+      "sourceUrl": "https://gulfnews.com/world/americas/world/americas/{{slug}}-1.500780912-1.500780912",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-12T05:15:39.630Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "25d55478492813c2995cc01248f505086a6c9837edc1fdf614ba28c4c6e2abf8",
+      "title": "Percy Jackson Season 3 finale review: Victory tastes like ash when childhood is collateral damage",
+      "sourceUrl": "https://gulfnews.com/entertainment/percy-jackson-season-3-finale-review-grief-is-the-real-labyrinth-and-everyones-running-into-walls-1.500778430",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-12T05:15:42.495Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

@@ -61820,6 +61820,24 @@
       "processedDate": "2026-12-12T08:00:55.375Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "69073fad56df9b5b931815630ce00a93e7d319ee8fd231b8eab8c3d5877d5a97",
+      "title": "Ajman parking: How to book tickets, pay fees and get annual subscriptions",
+      "sourceUrl": "https://gulfnews.com/living-in-uae/transport/ajman-parking-how-to-book-tickets-pay-fees-and-get-annual-subscriptions-1.500781258",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-12T11:00:53.145Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "4b25fd18bf7f4238c6a509930bb3a2c10d6919227d288e317d60e9cabc8985a0",
+      "title": "From student app to $220-million valuation: Story of Abu Dhabi-based AIREV",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/technology-student-app-220-million-valuation-abu-dhabi-based-airev",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-12T11:00:55.141Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

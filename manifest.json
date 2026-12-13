@@ -61901,6 +61901,24 @@
       "processedDate": "2026-12-13T09:30:52.512Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "0e9f0bb4570f837705f4dce763d910d7ef48d5497f8c827e12801b6b7d312ae0",
+      "title": "UAE sets seven rules for marking school exams to ensure fairness and accuracy",
+      "sourceUrl": "https://gulfnews.com/uae/education/uae-sets-seven-rules-for-marking-school-exams-to-ensure-fairness-and-accuracy-1.500782068",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-13T10:16:41.196Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-13-uae-exam-marking-rules-2026-2027.md"
+    },
+    {
+      "urlHash": "9a3b3b6c3048077768c49343cd7afe018b21e321ec82fcb706272f6359d6353d",
+      "title": "UAE sets seven rules for marking school exams to ensure fairness and accuracy - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlpDU0U3OXBfeVBmdFZES3Z5aEFDbkpYQ2pGMXlhT1dGV2N0WFZ6eDJUbmNCSFBlWW9Zc21NVkNHZmhOSkQta0pGMEVzZ09CUE1oeGZBYk5YR3RWejNmS0lVTnktREJuelRIS2xjUWthZlExbm1zTUFyYWRMNENyMl9kWEEta2pxZWN3X3VTOTdrcTl0MjdSR191czNrT2x3Tkttd0s4eVhua3JrWWlraFpTb2loSWdhOHZ3Ni1LR0NNd9IB1AFBVV95cUxQV0JCYmN3V3F0Z29TZV96Qm0yaGF4M1NmdlZUSHlyQmhFTlJfT1JQbmI4T09TMXhOMkNIRFdfOEpRc0k4QzdtbXJqLW1HQkFDdlFyc2tmeE03b29qdzZoZHVTQTdoVlVhZGlJWHRDdDNDUFFBMEYydUxHSVpBS0o0UUhJSHR5ZGNSSTRwODdqV1I1YzYzR08zVDJiUjc0cGIzYS1paXB5VWNLeWgxN2xTSno1ZGlxUEtBWURINWRnTzlMbjRPOWxMcmF6RFdzcmNDVXAxaQ?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-13T10:16:41.196Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-13-uae-exam-marking-rules-2026-2027.md"
     }
   ]
 }

@@ -62513,6 +62513,33 @@
       "processedDate": "2026-12-15T18:00:48.861Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "c45d4de296d0ea336e2f82aa33f9888a26ca8a5f3fbb7b92187d831fef1484b1",
+      "title": "UAE education ministry launches winter camps aiming to attract 10,000 students",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/education/uae-education-ministry-winter-camps-public-school-students-2026-2027",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-15T18:31:10.147Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "ef08e116835b489329bd01845a3db5f2ae7e29e263f0c2ddb33f0439d4a8b519",
+      "title": "UAE education ministry launches winter camps aiming to attract 10,000 students - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHNmckFYN0x1eWhnSjNXbmJEdHd2RXVEUlF2d3ZwV1dsV0Q4bWlNaVZxX3cwS0Z6d3lSelBUZVUwLU5ndXp4WGJQczRpU2RuWS0yMEVEUmtUWFE0bW5ldmxTWDc0b2lGalVyakJNclJrM2dBZnZXRVJLdEl5WGJUUC1PQ2E2QktjQ3FBcmNjTFRUa09OaUZMMXlmdlFxWnl2M3RLMXd1TExXTC1QcURuT9IBuAFBVV95cUxObzFxblRKSlN2akliWlNVSjlwN2VWZ1FDSVlKQkNndlpXLXpwaDQ2MGNtLVRNdVRPZENxWmdlOWVRSGdESDh1NWUzTTRkdlp0WHRQSmFtMU54aVJOUUl2eElmT3BEV2NYdHdISFJYQWxPTHpfWmdnZU92UGRuWUFSbEVpVktrakpyZkdRQlA2YkhWYVFMS29XZ2t0VExHLW9aQjN5OV90YlVDUFItV08tdXI0NGdndnZO?oc=5",
+      "sourceName": "Khaleej Times Education (via Google News)",
+      "processedDate": "2026-12-15T18:31:48.731Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-15-uae-ministry-education-winter-camps.md"
+    },
+    {
+      "urlHash": "ef08e116835b489329bd01845a3db5f2ae7e29e263f0c2ddb33f0439d4a8b519",
+      "title": "UAE education ministry launches winter camps aiming to attract 10,000 students - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHNmckFYN0x1eWhnSjNXbmJEdHd2RXVEUlF2d3ZwV1dsV0Q4bWlNaVZxX3cwS0Z6d3lSelBUZVUwLU5ndXp4WGJQczRpU2RuWS0yMEVEUmtUWFE0bW5ldmxTWDc0b2lGalVyakJNclJrM2dBZnZXRVJLdEl5WGJUUC1PQ2E2QktjQ3FBcmNjTFRUa09OaUZMMXlmdlFxWnl2M3RLMXd1TExXTC1QcURuT9IBuAFBVV95cUxObzFxblRKSlN2akliWlNVSjlwN2VWZ1FDSVlKQkNndlpXLXpwaDQ2MGNtLVRNdVRPZENxWmdlOWVRSGdESDh1NWUzTTRkdlp0WHRQSmFtMU54aVJOUUl2eElmT3BEV2NYdHdISFJYQWxPTHpfWmdnZU92UGRuWUFSbEVpVktrakpyZkdRQlA2YkhWYVFMS29XZ2t0VExHLW9aQjN5OV90YlVDUFItV08tdXI0NGdndnZO?oc=5",
+      "sourceName": "Khaleej Times Schools (via Google News)",
+      "processedDate": "2026-12-15T18:31:48.731Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-15-uae-ministry-education-winter-camps.md"
     }
   ]
 }

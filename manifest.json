@@ -62450,6 +62450,15 @@
       "processedDate": "2026-12-15T13:16:23.581Z",
       "relevant": true,
       "outputFile": "output/2026-12-15-abu-dhabi-childrens-wellbeing-study.md"
+    },
+    {
+      "urlHash": "b4b8206dfdc4554dab472bc90554982c37b49ed0396a45b472db9a566fd6c791",
+      "title": "Al Jabr EFI opens enrolment for its French nursery and kindergarten in Dubai",
+      "sourceUrl": "https://www.khaleejtimes.com/kt-network/al-jabr-efi-opens-enrolment-for-its-french-nursery-and-kindergarten-in-dubai",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-15T13:30:45.460Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

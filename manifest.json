@@ -62315,6 +62315,24 @@
       "processedDate": "2026-12-15T08:45:39.646Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "7e8016044444cc3d3f70c4fd931bee236e5633acc87164c77b9056c9e7180ebc",
+      "title": "UAE schools welcome more than 1.27 million students in 2026–27 academic year",
+      "sourceUrl": "https://gulfnews.com/uae/education/uae-schools-welcome-more-than-127-million-students-in-202627-academic-year-1.500784263",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-15T09:00:52.407Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "1fae749a30d3758131a87673bb6c9079d7d8e5bd36fe7cf1b87e00a8bce06293",
+      "title": "Bruno Mars opens up about his late parents and the inspiration behind 'The Romantic'",
+      "sourceUrl": "https://www.khaleejtimes.com/entertainment/bruno-mars-parents-musical-upbringing-zane-lowe-interview",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-15T09:00:54.779Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

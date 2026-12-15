@@ -62540,6 +62540,33 @@
       "processedDate": "2026-12-15T18:31:48.731Z",
       "relevant": true,
       "outputFile": "output/2026-12-15-uae-ministry-education-winter-camps.md"
+    },
+    {
+      "urlHash": "588ec6a8817a6784c993b53bcff6464f178d64d7f3210793d55592837962f0b8",
+      "title": "UAE launches eight winter camps for more than 10,000 public school students",
+      "sourceUrl": "https://gulfnews.com/uae/education/uae-launches-eight-winter-camps-for-more-than-10000-public-school-students-1.500785220",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-15T19:15:38.280Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "a14b6d14c78a88e572af98cafad5a473cac6a309f41edbc3a0e8de502f2f25fe",
+      "title": "UAE launches eight winter camps for more than 10,000 public school students - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU3doN0lmR0owdGdaZUJHVHNzbVpuTkVPNmZBa19OazRfeFdEUUxpalQ3dm1Qd05ZX1l2c3puaGFIZmVEMEQ0TDJXLW5KNzZieGtpbGp5aFFaaERKbWxEamN4YjNWODRMbm9hTHJOX3FTUmd5cEZKUEV5c0JQNmdqQWIwZlZvVW9CV1VpOW1DNTE4U2h6eFlUMk9aZ2hXWjFZTG5ya3hScTRib0otZjlBcm44QmVvTzlST2VselBR0gHQAUFVX3lxTE5zWVVlaFoxR3Z1U1ZLb3ZkdDFpR294X1luaHRjMFhuR2V4dDlpci1QVmFSa2o2Zm9BVzJibUhMYlhHbV9teFNMVVJvU0VOdFpPbnFsdzhBYW9XLU9hLWZnclV6UXFOa2JoNzJCUmJHTlkzeVh1V18tQWRydlZ5ZUgwTXZHMjdlYzZiaFRzUWUtT3FJSVRyM0tsTllGc1dFcFZmQ01FZDJVM0FodjNtNF9sV08xUnA2bkxRSVlIa1N6dkptXzJFSEsyVWFwampEc2w?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-15T19:15:41.158Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "a14b6d14c78a88e572af98cafad5a473cac6a309f41edbc3a0e8de502f2f25fe",
+      "title": "UAE launches eight winter camps for more than 10,000 public school students - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU3doN0lmR0owdGdaZUJHVHNzbVpuTkVPNmZBa19OazRfeFdEUUxpalQ3dm1Qd05ZX1l2c3puaGFIZmVEMEQ0TDJXLW5KNzZieGtpbGp5aFFaaERKbWxEamN4YjNWODRMbm9hTHJOX3FTUmd5cEZKUEV5c0JQNmdqQWIwZlZvVW9CV1VpOW1DNTE4U2h6eFlUMk9aZ2hXWjFZTG5ya3hScTRib0otZjlBcm44QmVvTzlST2VselBR0gHQAUFVX3lxTE5zWVVlaFoxR3Z1U1ZLb3ZkdDFpR294X1luaHRjMFhuR2V4dDlpci1QVmFSa2o2Zm9BVzJibUhMYlhHbV9teFNMVVJvU0VOdFpPbnFsdzhBYW9XLU9hLWZnclV6UXFOa2JoNzJCUmJHTlkzeVh1V18tQWRydlZ5ZUgwTXZHMjdlYzZiaFRzUWUtT3FJSVRyM0tsTllGc1dFcFZmQ01FZDJVM0FodjNtNF9sV08xUnA2bkxRSVlIa1N6dkptXzJFSEsyVWFwampEc2w?oc=5",
+      "sourceName": "Gulf News Schools (via Google News)",
+      "processedDate": "2026-12-15T19:15:44.303Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

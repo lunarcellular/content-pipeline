@@ -62387,6 +62387,15 @@
       "processedDate": "2026-12-15T12:01:00.006Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "47a31c6dbaea79fc5cf6a1333fd287adecf8a44890eb9aa741dbdea53682d61a",
+      "title": "Dubai health update: Can the flu vaccine give you influenza? Do antibiotics treat the flu?",
+      "sourceUrl": "https://gulfnews.com/uae/health/dubai-health-update-can-the-flu-vaccine-give-you-influenza-do-antibiotics-treat-the-flu-1.500784703",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-15T12:45:41.631Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

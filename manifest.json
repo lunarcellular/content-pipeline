@@ -62684,6 +62684,24 @@
       "processedDate": "2026-12-16T09:45:42.280Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "fd1318cb44e9ff3ee34a8871040db062d618b026cbb31355b71f52f8a990250e",
+      "title": "UAE extends maternity leave, parental benefits for government employees",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-extends-maternity-leave-parental-benefits-for-government-employees",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-16T10:15:42.707Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "2030a2e101b5e8d7e2b6d211d790e223345941a1bab70ba635b382115bed9923",
+      "title": "Dubai schoolgirl Kashvi Majmundar lands dream role in Shah Rukh Khan's King",
+      "sourceUrl": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/16/dubai-schoolgirl-kashvi-majmundar-lands-dream-role-in-shah-rukh-khans-king/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-16T10:15:45.933Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

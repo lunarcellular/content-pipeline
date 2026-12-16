@@ -62567,6 +62567,24 @@
       "processedDate": "2026-12-15T19:15:44.303Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b5464257a7c167025cbf32fb186348805b070c3d86954625212c165c7de439b8",
+      "title": "Tributes pour in for UAE schoolgirl who died of cardiac arrest in Abu Dhabi",
+      "sourceUrl": "https://gulfnews.com/uae/tributes-pour-in-for-uae-schoolgirl-who-died-of-cardiac-arrest-in-abu-dhabi-1.500785219",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-16T03:01:03.855Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "c0c66fd947ad303d10391c171afd5c235a766552d9d4d70b871039ab7d28cf15",
+      "title": "Trump describes G20 as 'consequential' despite few deliverables for Washington",
+      "sourceUrl": "https://www.thenationalnews.com/news/us/2026/12/15/trump-xi-g20-miami/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-16T03:01:05.720Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

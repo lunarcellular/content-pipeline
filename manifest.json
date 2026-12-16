@@ -62648,6 +62648,15 @@
       "processedDate": "2026-12-16T08:00:48.213Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "6c1fa88d37970fa4afa4547406049f908ed47c0d3d3db027948542b60741dfb7",
+      "title": "Iraq’s PMF orders disbanded Kataib Hezbollah-linked brigades to relocate to camps",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/16/iraqs-pmf-orders-disbanded-kataib-hezbollah-linked-brigades-to-relocate-to-camps/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-16T08:30:52.114Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

@@ -62792,6 +62792,51 @@
       "processedDate": "2026-12-16T23:08:02.762Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "0945f3409b828ac88c2135aefac0ffd7ec2a4bb6c940d2c66879a1ae83087423",
+      "title": "Rethinking the classroom for a creative generation",
+      "sourceUrl": "https://gulfnews.com/opinion/op-eds/rethinking-the-classroom-for-a-creative-generation-1.500786383",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T03:00:53.692Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "07a2e51589b1ef126ee65eb16aecc1e0c7a1e6a561ebaeecca12e82c8cd1e28f",
+      "title": "Dubai landlord seeks tenants’ tax details, warns of possible Ejari delays",
+      "sourceUrl": "https://gulfnews.com/business/tax-news/dubai-landlord-seeks-tenants-tax-details-warns-of-possible-ejari-delays-1.500786219",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T03:00:55.661Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "ca0bf2e289133e78c5e1682ea68d0ba8750d03b2c5699d466a9d959f8774e124",
+      "title": "Yemen's Houthis claim Saudi strike kills 15, mostly children",
+      "sourceUrl": "https://gulfnews.com/world/mena/yemens-houthis-claim-saudi-strike-kills-15-mostly-children-1.500786390",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T03:00:58.138Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "082cb457a3f211843264306c4abe8d0fc6df0c24c80223668c4d68e61b8a8cff",
+      "title": "Rethinking the classroom for a creative generation - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTEx2WGZ5cUdsSWNuVGxzZmtRNHA0ZU1rZGhmbFFXQUxYNG5uNHpidDVtTWtYY2pBckpiUEMyMmM3a1lBYzV5c0lOM2VNdFBSSlV1dTZuQ042bG5Za0pETWpKMGVad0c5TGpPSWZaS3dvdU5NQThVb2cwTDdoaWJRNEFsZ2V0Sm1CLXhoSWsta0J0YkNNRGxBRmRRU1dmbzTSAbIBQVVfeXFMTjBLOXh2allTQTZfY3ZGTHQzZUlvb25KZF9BTmRaUHlSWEs5Ry1qWXItZ1dGRXNCWjNpVjdFN2k2c2lpbnNXWkZhTng4ZTlYZmlEOVVKWTYzVWw5RGM3QmRSd00zZVpPMXBSMkZJclg4d1ZUWVlyX2NkRDI1QkZncjh6VjhIVVQ2REJpZW9SZ0c5QjRqR2FVcUh2UG40RTk2eUo4TXpZMnRDcU5yb2FqQjZLZw?oc=5",
+      "sourceName": "Gulf News Schools (via Google News)",
+      "processedDate": "2026-12-17T03:01:00.429Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "35698e62f19011d1589d7fc7a4238dd6130dd94a01ecde7f34a4de73c9c56f14",
+      "title": "First Ukrainian-European antiballistic interceptor to be tested in early 2027, France says",
+      "sourceUrl": "https://www.thenationalnews.com/news/europe/2026/12/16/first-ukrainian-european-antiballistic-interceptor-to-be-tested-in-early-2027-france-says/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-17T03:01:03.289Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

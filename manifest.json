@@ -63062,6 +63062,24 @@
       "processedDate": "2026-12-17T16:45:43.931Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b056cfb66478e9910545c72d56a79b03bef1a6cf127213154dcf5983cd1df59d",
+      "title": "ADIB Shares to Begin Trading on the ADX on December 18",
+      "sourceUrl": "https://www.khaleejtimes.com/business/adib-shares-to-begin-trading-on-the-adx-on-december-18",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-17T18:15:57.855Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "0342980a7ea3a533e68acccf819392b3d9abc931e550836f620efd049cd780bb",
+      "title": "Police step up security after threats to 40 UK mosques and faith schools",
+      "sourceUrl": "https://www.thenationalnews.com/news/uk/2026/12/17/police-step-up-security-after-threats-to-40-uk-mosques-and-faith-schools/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-17T18:16:00.147Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

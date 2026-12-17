@@ -62900,6 +62900,33 @@
       "processedDate": "2026-12-17T05:45:36.698Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b9dd9ceaf75b3990d52b9051e02740a1ec8e46fa618c1e5652336de536cea18d",
+      "title": "Egypt: Court upholds death sentence for father who killed four children",
+      "sourceUrl": "https://gulfnews.com/world/mena/egypt-court-upholds-death-sentence-for-father-who-killed-four-children-1.500787014",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T07:30:49.461Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "e0631681a5a0119a2d00d1cf8f628cd32c02fcb6aed505224e3d7690516a317c",
+      "title": "Dubai schoolgirl Kashvi Majmundar bags role in Shah Rukh Khan's King after playing young Priyanka Chopra in hit series: ‘He even noticed my dimples’",
+      "sourceUrl": "https://gulfnews.com/entertainment/dubai-schoolgirl-kashvi-majmundar-bags-role-in-shah-rukh-khans-king-after-playing-young-priyanka-chopra-in-hit-series-he-even-noticed-my-dimples-1.500786998",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T07:30:51.980Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "9b617e1d4758cbc0eb1271d1e65b193710b187d95f5d2a382cc2ffa9fd21db6c",
+      "title": "How offices evolve to foster community, well-being, and flexibility",
+      "sourceUrl": "https://gulfnews.com/gn-focus/how-offices-evolve-to-foster-community-well-being-and-flexibility-1.500786995",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T07:30:54.891Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

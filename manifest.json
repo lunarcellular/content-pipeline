@@ -62954,6 +62954,33 @@
       "processedDate": "2026-12-17T09:15:37.849Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "401e2352f0cc88176056a4b19ea30a9810b53119019f9228b910f1345d5fb7fd",
+      "title": "Raising multilingual children in the UAE: How parents can keep Arabic alive at home",
+      "sourceUrl": "https://gulfnews.com/uae/education/raising-multilingual-children-in-the-uae-how-parents-can-keep-arabic-alive-at-home-1.500787208",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T10:00:51.819Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "e31bf49fe1ba0dd9d12e13d7e7750da037d254641a7fca09fc3841cb23521f8e",
+      "title": "Cleveland Clinic Abu Dhabi launches Arabic songs to help stroke patients speak again",
+      "sourceUrl": "https://gulfnews.com/uae/health/cleveland-clinic-abu-dhabi-launches-arabic-songs-to-help-stroke-patients-speak-again-1.500787207",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-17T10:00:54.192Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "cec638b5525676639488cc95f7a5e04dc98a5856efd6b409c293b6346aaa95c8",
+      "title": "Gargash leads tributes to broadcaster who announced formation of UAE",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/17/gargash-leads-tributes-to-broadcaster-who-announced-formation-of-uae/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-17T10:00:56.227Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

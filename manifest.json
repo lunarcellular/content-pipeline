@@ -63035,6 +63035,24 @@
       "processedDate": "2026-12-17T14:00:49.608Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "f88b93044f0ade6c27a7df19632f4e4f9454a52fc71c9b90b37eb9317b7644a3",
+      "title": "US set to ban Chinese cars despite long-term fears of backfiring",
+      "sourceUrl": "https://www.khaleejtimes.com/business/auto/us-to-ban-chinese-cars",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-17T14:45:41.740Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "1765b5129b6287773e12a7aa1d36033b109f7c2e786d9dbca37a222236a12b07",
+      "title": "ADIB shares from Dh1.75bn rights issue expected to begin trading on Friday",
+      "sourceUrl": "https://www.thenationalnews.com/business/banking/2026/12/17/adib-shares-from-dh175bn-rights-issue-expected-to-begin-trading-on-friday/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-17T14:45:44.060Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

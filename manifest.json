@@ -62873,6 +62873,15 @@
       "processedDate": "2026-12-17T05:00:50.951Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "0615beebe2a65896278600c5e0ce537434c847250d7757421d9cb2cdb0b55d5e",
+      "title": "Oil prices climb for a second day as tanker attacks spread across the Gulf",
+      "sourceUrl": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-17T05:15:42.955Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

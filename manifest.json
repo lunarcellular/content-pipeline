@@ -63143,6 +63143,24 @@
       "processedDate": "2026-12-18T08:16:03.311Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "37b14d6820699b81dd8bc7bb3fc3493fe5a641f26cc43dbb5aea38fd7628718f",
+      "title": "Mashreq offers zero transfer fees on international money transfers in the UAE",
+      "sourceUrl": "https://gulfnews.com/uae/mashreq-offers-zero-transfer-fees-on-international-money-transfers-in-the-uae-1.500755158",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-18T08:45:45.486Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "9735f2318929d54ffa8e56e172bca65caa88b80dadd911f2b411c168ab15a3a0",
+      "title": "Meet the 10-year-old Dubai student starring alongside Shah Rukh Khan in 'King'",
+      "sourceUrl": "https://www.khaleejtimes.com/entertainment/meet-dubai-student-kashvi-majmundar-starring-in-shah-rukh-khan-king",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-18T08:45:47.788Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

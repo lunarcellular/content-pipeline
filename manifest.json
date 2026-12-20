@@ -63440,6 +63440,33 @@
       "processedDate": "2026-12-20T08:45:58.791Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "8b107487978f32bbb1d44199c90deb47281599bf61c2c23f08a6488bf8d12015",
+      "title": "UAE schools introduce six rules for students using digital tools and AI",
+      "sourceUrl": "https://gulfnews.com/uae/education/six-rules-for-uae-students-digital-tools-ai-1.500790373",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-20T10:16:52.222Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-20-uae-schools-digital-tools-guidelines.md"
+    },
+    {
+      "urlHash": "27d7ef7159a42bc2170e059d424012e1e078c0f04f4902278b0e794100b0d699",
+      "title": "UAE schools introduce six rules for students using digital tools and AI - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUdneF9WWVhsR0o1bUZ2ZER6OWNxVFVfRTg2RDJ4REJpR25ZWXB4NFdyaHNSc0JJeVVxUFFidlFVVU51Uk1YOTBnQmdwT1hlekVyVnlkMVRhbDhUNWlpaXpPZVJpcXJCYU52bmRBVl96VWluV0FqbHlPYV9zS3BPWFNXN2JaN1RFLThMcDVHRGZ6Wm020gGnAUFVX3lxTFAteXI1SE5tSVhJTVlZTGVGQnA5TkMzLVdXMGhGVnp5VXhsbDJEaDIwbkJ5Y0ZtVWI5ejVZOUtiTlNPS3BYYXZEblNFNGhPWmZFTUJfX1oteTdBcklRaVUyXzh1TE1SMHJvTTZ0OGNZOEMzVWN3RjZnRjVudi1pMlRjT2dtNENrQmt5cGdGVFJCUV9GeU96d3g3NXRUX2VTZjdtT29tc1FJ?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-20T10:16:52.222Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-20-uae-schools-digital-tools-guidelines.md"
+    },
+    {
+      "urlHash": "27d7ef7159a42bc2170e059d424012e1e078c0f04f4902278b0e794100b0d699",
+      "title": "UAE schools introduce six rules for students using digital tools and AI - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUdneF9WWVhsR0o1bUZ2ZER6OWNxVFVfRTg2RDJ4REJpR25ZWXB4NFdyaHNSc0JJeVVxUFFidlFVVU51Uk1YOTBnQmdwT1hlekVyVnlkMVRhbDhUNWlpaXpPZVJpcXJCYU52bmRBVl96VWluV0FqbHlPYV9zS3BPWFNXN2JaN1RFLThMcDVHRGZ6Wm020gGnAUFVX3lxTFAteXI1SE5tSVhJTVlZTGVGQnA5TkMzLVdXMGhGVnp5VXhsbDJEaDIwbkJ5Y0ZtVWI5ejVZOUtiTlNPS3BYYXZEblNFNGhPWmZFTUJfX1oteTdBcklRaVUyXzh1TE1SMHJvTTZ0OGNZOEMzVWN3RjZnRjVudi1pMlRjT2dtNENrQmt5cGdGVFJCUV9GeU96d3g3NXRUX2VTZjdtT29tc1FJ?oc=5",
+      "sourceName": "Gulf News Schools (via Google News)",
+      "processedDate": "2026-12-20T10:16:52.222Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-20-uae-schools-digital-tools-guidelines.md"
     }
   ]
 }

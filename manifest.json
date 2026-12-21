@@ -63539,6 +63539,42 @@
       "processedDate": "2026-12-21T04:30:56.596Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "26742a38e0c291737ab17f3ea7881c801aba518e2f164154bdd8e819143dd458",
+      "title": "UAE school admissions 2027-28: Some year groups already full as parents apply months ahead",
+      "sourceUrl": "https://gulfnews.com/living-in-uae/education/uae-school-admissions-2027-28-early-enrolment-1.500790850",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-21T04:45:45.793Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "8f96d235d72b7509491a8af145eec15a94a0eb1dc155437372091cf6462b4934",
+      "title": "UAE school admissions 2027-28: Some year groups already full as parents apply months ahead - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU5qQl9LT3N2WlIwUEFYck5zdXhLLUp1UFlxdUZLUTZRelZmWjFGcWx6N1MxWEFGV2JWeFJRb3dkVFl5ZE1wVmV1OGNwWC0xQlYwZ0otU0VNYktEZzZ0Y3l3cjdSZ1F2OVRDRFNybUFNLTV1Q2xQdngxZEpOekxKZDI3aFl2STRDM2NXOHctSXNoZ29jMHV4ZHEyVk9QOVEwUDFKTNIBtwFBVV95cUxQLUpmb0xSOUNzVDRJbmtsci1UWGF6VWt5UUwxLUk2dkZXR2tvR2U3blZpTEZVWGNCRjZkNER4Z2VCZXpMZnFEWTBrM0FTVXRYSkhWOHozeHdieTdrQU82Smw0ZnFZcnRYNm5BcjhYRm52QmZubkVxTU5tT3hhT3M2X2d0WWRwSzFRcmdVbXhkWHltN3hyRDVYY1QwTWRmQmlETTBsSnpCVW94ajhkdlBJZGI2emVoUFU?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-21T04:45:47.959Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "8f96d235d72b7509491a8af145eec15a94a0eb1dc155437372091cf6462b4934",
+      "title": "UAE school admissions 2027-28: Some year groups already full as parents apply months ahead - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU5qQl9LT3N2WlIwUEFYck5zdXhLLUp1UFlxdUZLUTZRelZmWjFGcWx6N1MxWEFGV2JWeFJRb3dkVFl5ZE1wVmV1OGNwWC0xQlYwZ0otU0VNYktEZzZ0Y3l3cjdSZ1F2OVRDRFNybUFNLTV1Q2xQdngxZEpOekxKZDI3aFl2STRDM2NXOHctSXNoZ29jMHV4ZHEyVk9QOVEwUDFKTNIBtwFBVV95cUxQLUpmb0xSOUNzVDRJbmtsci1UWGF6VWt5UUwxLUk2dkZXR2tvR2U3blZpTEZVWGNCRjZkNER4Z2VCZXpMZnFEWTBrM0FTVXRYSkhWOHozeHdieTdrQU82Smw0ZnFZcnRYNm5BcjhYRm52QmZubkVxTU5tT3hhT3M2X2d0WWRwSzFRcmdVbXhkWHltN3hyRDVYY1QwTWRmQmlETTBsSnpCVW94ajhkdlBJZGI2emVoUFU?oc=5",
+      "sourceName": "Gulf News Schools (via Google News)",
+      "processedDate": "2026-12-21T04:45:52.476Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "f0dc4765cab0ac36596db3f28fe9672b9d8ae08fde8295dff9a0c8ca74e6b3de",
+      "title": "India's Chinakuri coal mine disaster puts spotlight on worker risks, safety inspections",
+      "sourceUrl": "https://www.khaleejtimes.com/world/asia/india-chinakuri-coal-mine-disaster-focus-worker-safety-inspections",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-21T04:45:55.353Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

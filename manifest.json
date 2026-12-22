@@ -63935,6 +63935,24 @@
       "processedDate": "2026-12-22T12:00:53.193Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "13ae5f545bb798de087d46663653193595c48c6eeeba60281bb8bc5b255fe502",
+      "title": "ECA's home visits aim to bridge gaps in children's development and belonging in Abu Dhabi",
+      "sourceUrl": "https://gulfnews.com/uae/abu-dhabi/ecas-home-visits-aim-to-bridge-gaps-in-childrens-development-and-belonging-in-abu-dhabi-1.500792839",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-22T13:30:54.872Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "03a6d8f18dbe5c2aecaefcc93c5ba234f4c40903ea6b1fe609f714addd7bec44",
+      "title": "Trump administration wants to pay some parents to stay at home with their children",
+      "sourceUrl": "https://gulfnews.com/world/americas/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children-1.500792828",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-22T13:30:57.053Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

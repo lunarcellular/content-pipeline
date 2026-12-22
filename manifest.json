@@ -63746,6 +63746,15 @@
       "processedDate": "2026-12-21T23:45:49.488Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "c65e32253c3c8f4937f266eb948b88b7f940fafce8214b9987e8882c9ea5ce58",
+      "title": "US strike in Iraq kills Iranian military figures and Kataib Hezbollah commander",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-22T04:31:00.535Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

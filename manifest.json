@@ -63971,6 +63971,33 @@
       "processedDate": "2026-12-22T14:20:59.044Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "4d4beec5669a3ed12d414136b92ea8f2e634edd1eadee3d7f1431e8e5090ea45",
+      "title": "Argentine court convicts members of Maradona's medical team in homicide trial",
+      "sourceUrl": "https://www.khaleejtimes.com/sports/football/football-diego-maradona-death-medical-team-sentenced-homicide-trial",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-22T16:15:45.768Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "6856ec77734a6f1676bb7bf9d75a32ffb79ba4afc820159256e01506cd97345b",
+      "title": "Watch: University students rescue abandoned cats tied to tree in Sharjah's Madam desert",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/watch-university-students-rescue-abandoned-cats-tied-to-tree-in-sharjahs-madam-desert",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-22T16:15:48.220Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "6856ec77734a6f1676bb7bf9d75a32ffb79ba4afc820159256e01506cd97345b",
+      "title": "Watch: University students rescue abandoned cats tied to tree in Sharjah's Madam desert",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/watch-university-students-rescue-abandoned-cats-tied-to-tree-in-sharjahs-madam-desert",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-22T16:15:50.728Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

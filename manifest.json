@@ -63899,6 +63899,24 @@
       "processedDate": "2026-12-22T10:46:00.254Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "df8e0b1aa7ba125bc9aacbdc0bcbbc7786da71e2d3f83f7911b67d0d4961ed30",
+      "title": "US regulator sues Roblox, says its chat features put children and teens at risk",
+      "sourceUrl": "https://www.khaleejtimes.com/business/tech/us-regulator-ftc-sues-roblox-child-teen-safety",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-22T11:00:58.448Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "0a51f86ac81d98871327f79aeb1e3e1cc7d218c7f18919d7f98c8f724235b232",
+      "title": "From learning to earning: Bridging the gap between education and employment",
+      "sourceUrl": "https://www.thenationalnews.com/in-focus/2026/12/22/from-learning-to-earning-bridging-the-gap-between-education-and-employment/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-22T11:01:01.014Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

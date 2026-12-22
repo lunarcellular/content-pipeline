@@ -64016,6 +64016,15 @@
       "processedDate": "2026-12-22T17:31:14.180Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "325990b414f1b0df61f5ee5a205ea86ebe44719c1f56a791baddc241f53d458d",
+      "title": "US consumer confidence falls in December as midterm elections euphoria fizzles",
+      "sourceUrl": "https://www.khaleejtimes.com/business/us-consumer-confidence-falls-in-december-as-midterm-elections-euphoria-fizzles",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-22T18:15:44.420Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

@@ -64214,6 +64214,33 @@
       "processedDate": "2026-12-23T13:31:08.093Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "91fc282bfe2404a5ffceee0923a10425c873583429c057439c3a8a3a8ebe53d1",
+      "title": "When the Egyptian King mourned Egypt's King: Mohamed Salah pays tribute to legendary singer Mohamed Mounir",
+      "sourceUrl": "https://gulfnews.com/sport/football/when-the-egyptian-king-mourned-egypts-king-mohamed-salah-pays-tribute-to-legendary-singer-mohamed-mounir-1.500794156",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-23T14:00:57.967Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "1640cd16a7dc74d6c83228c1c99967f6ec65f839d0684e81db88879e5d6b76a9",
+      "title": "UAE cracks down on consumer violations with 42,000 inspections and 1,080 warnings",
+      "sourceUrl": "https://gulfnews.com/uae/uae-cracks-down-on-consumer-violations-with-42000-inspections-and-1080-warnings-1.500793932",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-23T14:01:01.062Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "6befdc002e34507f862820641a4d45cba37f2801d7cba7cc05c34875ca6fb5cc",
+      "title": "22 delivery bikes impounded, 300 violations recorded in Dubai after RTA inspections",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/transport/delivery-bikes-impounded-violations-dubai-rta-inspections",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-23T14:01:03.809Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

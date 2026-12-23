@@ -64142,6 +64142,15 @@
       "processedDate": "2026-12-23T08:00:59.380Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "7a0c077133d715227ea77c5f68c1ce6c87a92d23275b516e878c4b91b65bab5d",
+      "title": "12 killed in Pakistani airstrike on Afghanistan, Taliban govt says",
+      "sourceUrl": "https://www.khaleejtimes.com/world/asia/killed-pakistani-airstrike-afghanistan-taliban-govt",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-23T08:30:52.138Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

@@ -64394,6 +64394,15 @@
       "processedDate": "2026-12-24T15:00:59.958Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "797fe6ff246f129d4409122395d8b5b3fabe0942d87ff6d756534e5be112d8d7",
+      "title": "Libya reopens Tripoli airport after 12-year closure",
+      "sourceUrl": "https://gulfnews.com/world/mena/libya-reopens-tripoli-airport-after-12-year-closure-1.500795576",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-24T18:31:03.305Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

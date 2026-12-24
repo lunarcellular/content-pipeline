@@ -64331,6 +64331,24 @@
       "processedDate": "2026-12-24T10:30:57.819Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "6e7ee0c900c6e3d9990b9c9373f400351543c60b91bc1f6a504c439e4282e9b6",
+      "title": "UAE schools winter break: How to keep your kids busy",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/schools-and-parents/uae-schools-winter-break-activities-keep-kids-busy",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-24T10:45:58.117Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "6e7ee0c900c6e3d9990b9c9373f400351543c60b91bc1f6a504c439e4282e9b6",
+      "title": "UAE schools winter break: How to keep your kids busy",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/schools-and-parents/uae-schools-winter-break-activities-keep-kids-busy",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-24T10:46:00.649Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

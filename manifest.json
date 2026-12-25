@@ -64412,6 +64412,15 @@
       "processedDate": "2026-12-25T00:17:20.629Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "15149fa27a50af950f04628da915118c108db1333ccad0df10c20a8164c12c98",
+      "title": "Ten changes coming to UAE schools in 2027 that parents need to know",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/25/ten-changes-coming-to-uae-schools-in-2027-that-parents-need-to-know/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-25T03:01:41.420Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-25-changes-uae-schools-2027.md"
     }
   ]
 }

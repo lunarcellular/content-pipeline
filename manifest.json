@@ -64421,6 +64421,15 @@
       "processedDate": "2026-12-25T03:01:41.420Z",
       "relevant": true,
       "outputFile": "output/2026-12-25-changes-uae-schools-2027.md"
+    },
+    {
+      "urlHash": "a61cb97f31ef57a61fe7354e8c68cf8518289fb62a1f5163d3e15065a3f389ef",
+      "title": "As economies evolve rapidly, tomorrow’s industries depend on today’s classrooms ",
+      "sourceUrl": "https://www.thenationalnews.com/opinion/comment/2026/12/25/as-economies-evolve-rapidly-tomorrows-industries-depend-on-todays-classrooms/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-25T04:15:50.473Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

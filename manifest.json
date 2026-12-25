@@ -64466,6 +64466,33 @@
       "processedDate": "2026-12-25T07:00:55.185Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "ab5affc0255a4c40ea0d3fcf60098559676bf4521668635df274c481ea356834",
+      "title": "Elevate your festive table with these irresistible holiday recipes",
+      "sourceUrl": "https://gulfnews.com/friday/elevate-your-festive-table-with-these-irresistible-holiday-recipes-1.500795805",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-25T07:15:45.570Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "52d3118da96ef6a050ec04d2867141ecdc53948811c010d074d834dffbe3473c",
+      "title": "Beyond trade: How education is shaping the future of UAE-China diplomatic relations",
+      "sourceUrl": "https://gulfnews.com/uae/beyond-trade-how-education-is-shaping-the-future-of-uae-china-diplomatic-relations-1.500795382",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-25T07:15:48.885Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "40ef838302aaf12ec2227592cdfe96d2a77ca8ec78c0b01e20f70719b16bee2e",
+      "title": "Libya reopens Tripoli's main airport after more than a decade of closure",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/25/libya-reopens-tripolis-main-airport-after-more-than-a-decade-of-closure/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-25T07:15:51.013Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

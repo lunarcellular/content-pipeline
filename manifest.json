@@ -64538,6 +64538,15 @@
       "processedDate": "2026-12-25T13:45:52.557Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "2a4fda492cb03fa51bc663eb77a957aab4f879eb9599475c6203a60dc754c59f",
+      "title": "UAE weather update: Light rain possible in some areas as temperatures remain mild",
+      "sourceUrl": "https://gulfnews.com/uae/weather/uae-weather-update-light-rain-possible-in-some-areas-as-temperatures-remain-mild-1.500796305",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-25T17:00:56.553Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

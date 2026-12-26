@@ -64610,6 +64610,15 @@
       "processedDate": "2026-12-26T05:00:59.142Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "538aeeccd896c0b90d9e8fa0aff5afa61df00351bffb9dade6d0fc7d25050b9a",
+      "title": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait ",
+      "sourceUrl": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-26T06:01:07.699Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

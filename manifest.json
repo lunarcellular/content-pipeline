@@ -64637,6 +64637,24 @@
       "processedDate": "2026-12-26T08:01:39.429Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "3550e7bfdacacea69e0f983441d4decf6307e0515735b07ec3247134c4846496",
+      "title": "Iraq vows to confront threats after Kataib Hezbollah warn people near US embassy to move",
+      "sourceUrl": "https://www.khaleejtimes.com/world/mena/iraq-confront-threats-kataib-hezbollah-warn-people-us-embassy",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-26T13:13:15.425Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "26a56624409c87d67f020d2484c4a27e3d7f7450050baed704452b77f9109530",
+      "title": "Iran-backed Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-26T13:13:17.649Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

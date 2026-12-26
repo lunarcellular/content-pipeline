@@ -64718,6 +64718,15 @@
       "processedDate": "2026-12-26T19:00:56.360Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "4bf26dd136b41d19dcd23310dbe6c510e109e5647bdbfe362ab000d09d72190c",
+      "title": "Zelensky warns of possible 'massive' Russian strikes before New Year",
+      "sourceUrl": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-26T19:15:43.450Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

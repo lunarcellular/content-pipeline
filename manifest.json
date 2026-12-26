@@ -64700,6 +64700,15 @@
       "processedDate": "2026-12-26T16:01:15.783Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "754a765253e9c8bd65923cd8d7bfb72dd61bf31c14fac8ca282705920def31b6",
+      "title": "Israeli forces kill 11, including child, in Gaza: civil defence",
+      "sourceUrl": "https://gulfnews.com/world/mena/israeli-forces-kill-11-including-child-in-gaza-civil-defence-1.500796791",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-26T18:45:45.462Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

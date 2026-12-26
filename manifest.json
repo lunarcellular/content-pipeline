@@ -64547,6 +64547,42 @@
       "processedDate": "2026-12-25T17:00:56.553Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "3d213a94f789ef9b3ae82730c6d4326c44e15f98345f9c79ac9f3670c746f177",
+      "title": "Iran-backed Iraqi group Kataeb Hezbollah claims responsibility for Kuwait attack",
+      "sourceUrl": "https://gulfnews.com/world/mena/iran-backed-iraqi-group-kataeb-hezbollah-claims-responsibility-for-kuwait-attack-1.500796297",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-26T03:00:54.759Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "fd3a25a666f0714a859f243c67e77108b37f9ca607cc1db730be71b8e45ca59c",
+      "title": "Parental leave, child digital safety: What Year of the Family changed for UAE households",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/what-year-of-family-changed-households",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-26T03:00:57.577Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "fd3a25a666f0714a859f243c67e77108b37f9ca607cc1db730be71b8e45ca59c",
+      "title": "Parental leave, child digital safety: What Year of the Family changed for UAE households",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/what-year-of-family-changed-households",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-26T03:01:00.112Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "42e995f89284c600f11d4d03ef203eced8923d03fec67e7c2580da23b9234b16",
+      "title": "'I wish her every success': UAE's Lana Nusseibeh congratulates interim UN chief - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZnNOTm5MS0pHV3VYb3ZhRnZEc1RnTGoyV0Vlc3NpNXFPb2JNN24wYU5BM3NvWC1wVzFfOElzQl8wU3VEanZfbnpNNnhranlFZzZMbWxLXzVKcTJ6anRpQlU2MTdaSkZWUDlUTXgtdWxXRUV5LUVrNDRqT1VYNUxvSTdwN1Q4WjVLdHdzNHktMmJ4TG1MSVBOMUR3ejZCa0M2Smh2RkZneW43V0s0TVMw0gG3AUFVX3lxTE9XQkk0VkRqUm1qTDZudFE0dkZQUDk0eUgxM1p6SXFQZE1iOWRjSWdtUEhYTXVQNDJXTmtmOVhtZi14VmpKdGlNdHlVbkxkWUlXVUZpaE9sNGJSV0JySGVoSkhsNWNtZjdrN1Vwak1WUi1HdWhoZmJGNk5wMGtjc1laVlNHcGI1MHFreEZkcGl3UV9MNklCQlhyajlITGhHeGRueXhoQ1U0Si1zcS1SZVZuTnliekluZw?oc=5",
+      "sourceName": "Khaleej Times Education (via Google News)",
+      "processedDate": "2026-12-26T03:01:03.012Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

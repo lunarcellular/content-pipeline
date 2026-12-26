@@ -64583,6 +64583,15 @@
       "processedDate": "2026-12-26T03:01:03.012Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "a5f66c98a576e9bba99d3d1f9363e225de5c3ccb4ef0618a2fbb5f1a2c358d80",
+      "title": "UAE weather: Temperatures to drop to 6°C, rain possible ahead of New Year's Eve",
+      "sourceUrl": "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-6c-rain-possible-ahead-of-new-years-eve-1.500796424",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-26T03:15:48.930Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

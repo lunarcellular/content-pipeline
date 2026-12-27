@@ -64799,6 +64799,24 @@
       "processedDate": "2026-12-27T07:40:41.398Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "4bdc88f570d6fbb0588747c9c8415df868f08adcb021fad5060a288bc503203d",
+      "title": "'Respect our privacy': Kohli hits out after fans scare family on holiday",
+      "sourceUrl": "https://www.khaleejtimes.com/sports/cricket/respect-our-privacy-kohli-hits-out-after-fans-scare-family-on-holiday",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-27T09:15:58.265Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "7b0b245f8dc6decbc7f6b90bd5cd34a0a0fdd787c8f5c7f31d0aa51588a27bae",
+      "title": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-27T09:16:00.934Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

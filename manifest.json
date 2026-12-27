@@ -64880,6 +64880,24 @@
       "processedDate": "2026-12-27T13:15:47.381Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b58c74f4c3008fc9e6b5f7a2663309ae4c42541543a857233dc95bc3ac541b7f",
+      "title": "UAE Higher Education Award attracts over 1,400 entries",
+      "sourceUrl": "https://gulfnews.com/uae/education/uae-higher-education-award-attracts-over-1400-entries-1.500797446",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-27T13:30:52.475Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "2e1c854faff57434a5c72dc2c05059c7b9875c3d7f20845c78521cc7192ca5dc",
+      "title": "Hezbollah vows to keep up anti-govt protests with 'full determination and strength' ",
+      "sourceUrl": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-27T13:30:55.416Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

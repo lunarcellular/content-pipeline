@@ -65024,6 +65024,33 @@
       "processedDate": "2026-12-28T12:15:47.907Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "37bf7f87d28a0724046492e2d8354969e383a043aea1e9b9443349e2ab175d6b",
+      "title": "UAE schools to release first-semester results over 3 days - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUJQU1ZiVWZpVkF2eDVSaGhYbDF1MzREVzVmUS14OUpjc1p4U2p3MkJGR0M2V0NHUnFnS01UbE1MVWtHMldteGFXYUhrMXB6dzQ2Z3RQVnh6M2xGMllSX0xOeTkxcVVQLWlLVmxKZnY4Ull4R2txZE5EQ2F6S2poNGlqdDBZUzg1TFFHc2RXWEt1UGtjdFJQY2J3N2N2ZjA3QmF5ZmR0c9IBugFBVV95cUxOdjJiZlUtVjhHRlFzUWxpRGtUTUE1NXRxa3hzSTFXZEJWLUxXbWQ0OGZOZWtMaHZjLUMxS2tQNU53d2YtblphSWI5NGozWnlzSHlyT1VtTU54WVRySHNYRHdUTGJiVnJrNjd1RkQwNTNKcmdOWFpJV055M0p2VVpIcENOTG83dWxXRUp4c25IZjhOeGtMQzRWLWZVUGR5Z2VIYldkYnN0X01PZFVWU3VsZW56Wlg1cGZlV3c?oc=5",
+      "sourceName": "Gulf News Education (via Google News)",
+      "processedDate": "2026-12-28T12:31:20.457Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "37bf7f87d28a0724046492e2d8354969e383a043aea1e9b9443349e2ab175d6b",
+      "title": "UAE schools to release first-semester results over 3 days - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUJQU1ZiVWZpVkF2eDVSaGhYbDF1MzREVzVmUS14OUpjc1p4U2p3MkJGR0M2V0NHUnFnS01UbE1MVWtHMldteGFXYUhrMXB6dzQ2Z3RQVnh6M2xGMllSX0xOeTkxcVVQLWlLVmxKZnY4Ull4R2txZE5EQ2F6S2poNGlqdDBZUzg1TFFHc2RXWEt1UGtjdFJQY2J3N2N2ZjA3QmF5ZmR0c9IBugFBVV95cUxOdjJiZlUtVjhHRlFzUWxpRGtUTUE1NXRxa3hzSTFXZEJWLUxXbWQ0OGZOZWtMaHZjLUMxS2tQNU53d2YtblphSWI5NGozWnlzSHlyT1VtTU54WVRySHNYRHdUTGJiVnJrNjd1RkQwNTNKcmdOWFpJV055M0p2VVpIcENOTG83dWxXRUp4c25IZjhOeGtMQzRWLWZVUGR5Z2VIYldkYnN0X01PZFVWU3VsZW56Wlg1cGZlV3c?oc=5",
+      "sourceName": "Gulf News Schools (via Google News)",
+      "processedDate": "2026-12-28T12:31:21.085Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "c52815a5dda37cefdc8eec6f79667de412fc18d5b07a85df2e15c6f7cecb2787",
+      "title": "UAE schools to release first-semester results over 3 days",
+      "sourceUrl": "https://gulfnews.com/uae/education/uae-schools-to-release-first-semester-results-over-3-days-1.500798411",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-28T12:31:32.792Z",
+      "relevant": true,
+      "outputFile": "output/2026-12-28-uae-schools-first-semester-results-2027.md"
     }
   ]
 }

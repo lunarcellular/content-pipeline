@@ -65051,6 +65051,15 @@
       "processedDate": "2026-12-28T12:31:32.792Z",
       "relevant": true,
       "outputFile": "output/2026-12-28-uae-schools-first-semester-results-2027.md"
+    },
+    {
+      "urlHash": "72b8677b0004be3e7291609fe592e25681ac268e4c27e997315b41bab0426389",
+      "title": "Bridging the gap between education and employment",
+      "sourceUrl": "https://www.thenationalnews.com/in-focus/2026/12/28/bridging-the-gap-between-education-and-employment/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-28T13:15:45.472Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

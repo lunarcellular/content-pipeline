@@ -64970,6 +64970,15 @@
       "processedDate": "2026-12-28T03:01:23.468Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "550f513a9c6aedfbdb10b6a0cca5b563fc6443a36f78be0bbceecdaf924a9b5b",
+      "title": "UAE weather: Temperatures to drop to 4°C, rain possible over New Year holiday",
+      "sourceUrl": "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-4c-rain-possible-over-new-year-holiday-1.500797786",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-28T03:45:48.927Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

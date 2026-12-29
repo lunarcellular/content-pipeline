@@ -65132,6 +65132,24 @@
       "processedDate": "2026-12-29T06:30:50.424Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "e2a204af250148a27f1ea1fa9d1d399d59a95d78d57c2827ac29474bc3bdfc75",
+      "title": "Global Village hosts Michael Jackson tribute show featuring iconic hits and nostalgic performances",
+      "sourceUrl": "https://gulfnews.com/uae/dubai/global-village-hosts-michael-jackson-tribute-show-featuring-iconic-hits-and-nostalgic-performances-1.500799138",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-29T06:45:43.148Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "bd67c07e933e687aefa08c7a2837ac51e1e4c13edc06993f322eca8c30c8a4d0",
+      "title": "Did Cristiano Ronaldo deliberately avoid standing next to Vitinha at Globe Soccer Awards in Dubai?",
+      "sourceUrl": "https://gulfnews.com/sport/football/did-cristiano-ronaldo-deliberately-avoid-standing-next-to-vitinha-at-globe-soccer-awards-in-dubai-1.500799112",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-29T06:45:46.349Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

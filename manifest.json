@@ -65150,6 +65150,24 @@
       "processedDate": "2026-12-29T06:45:46.349Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "a32cb41b86b8be0c642fb37e0d1900868aa76194cfe6bed985fecd6275e45c3c",
+      "title": "India: Student drives straight into police station to escape alleged attackers",
+      "sourceUrl": "https://gulfnews.com/world/asia/india/india-student-drives-straight-into-police-station-to-escape-alleged-attackers-1.500798996",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-29T07:15:46.379Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "c7ff8691310a6b2d621473d4f27fbea8221f716470afb912727ec5538263af72",
+      "title": "Bangladesh raises 'concern' over possible India role in Sheikh Hasina's return bid",
+      "sourceUrl": "https://www.khaleejtimes.com/world/asia/bangladesh-accuses-india-role-sheikh-hasina-return-bid",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-29T07:15:48.883Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

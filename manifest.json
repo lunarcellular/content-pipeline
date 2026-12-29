@@ -65267,6 +65267,15 @@
       "processedDate": "2026-12-29T14:15:45.860Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "7a63ce5823c12e0de3a0f2f6843bdae8a8e1edf6b4c4aa5b2ab1129d2bf29902",
+      "title": "Google confirms theft of code from two Gemini AI models in cyberattack; no customer data accessed",
+      "sourceUrl": "https://gulfnews.com/technology/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed-1.500799772",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-29T16:15:50.761Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

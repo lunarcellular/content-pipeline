@@ -65222,6 +65222,24 @@
       "processedDate": "2026-12-29T10:45:42.826Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "80576287511b3da732ce35830a1c481a3de1569de44d95acbca47b367da68ece",
+      "title": "Globe Soccer Awards in Dubai: Mbappe's childhood dream comes full circle with Ronaldo - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVAtOVU2ZE55aWFuZ3B5dVczS01FcFVwU1NHRG1DeEd1TmlCenFzN29idUJsT1J4M3g3bWs4VV9ZbVd3M0xqRWU3WHlnbC02eENyWjREV2VRbkNlRlZvajkyT19WTkp1SFZSd0FCRzBEVjlQV2c5MlNCaHZmSEo3NW1xQ1hNR0ZycHZKWWgyN2Z1N2loTDJBMWRiZnBNT1NGc2JxUTdHQmxkR1lSd0lZ0gG3AUFVX3lxTE1nRWNDTkFhdUNEbEhNbVBYSFo5dU43Vy1hZFhncFdhVW1nSUdaRXhyYUxNUEd1eWZXM0UzNE84SzhFYTlHd2M2dnJlTE5LVkt4MjMtcldpQWIwbnJYMDJqb3NKUnN2TDh3RVg2N2ZlYWgydkNtcmxoT1U1Zl9xZmlxNjY2VVFGTXlwamtyV2ZIRGFRdHhwMDVnZjVJa1hXSVdLY3J2RTREV0tpYVNwVGxkVVZGVnNBbw?oc=5",
+      "sourceName": "Khaleej Times Education (via Google News)",
+      "processedDate": "2026-12-29T12:15:47.905Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "98b270f463f5fe7bbe462a7ead110de2c120c1b539f40b290c681c7226ab201a",
+      "title": "Abu Dhabi: Dh30,000 fine for placing preschool classrooms on the wrong floor",
+      "sourceUrl": "https://gulfnews.com/uae/education/abu-dhabi-dh30000-fine-for-placing-preschool-classrooms-on-the-wrong-floor-1.500799382",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-29T12:16:08.525Z",
+      "relevant": true,
+      "outputFile": null
     }
   ]
 }

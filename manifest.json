@@ -65213,6 +65213,15 @@
       "processedDate": "2026-12-29T10:15:47.124Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "add90754b721b1efbb4503dfc54ded14ba73d6ce8cf435a1fd99a4285f1737d7",
+      "title": "Abu Dhabi insurer hit by cyber incident, warns customers over possible data breach",
+      "sourceUrl": "https://gulfnews.com/uae/abu-dhabi-insurer-hit-by-cyber-incident-warns-customers-over-possible-data-breach-1.500799396",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-29T10:45:42.826Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

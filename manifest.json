@@ -65312,6 +65312,24 @@
       "processedDate": "2026-12-30T01:31:54.980Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "8ecaca294626be40d85636957c3d94c159eed8a810b6eda3e028fe243a78ee06",
+      "title": "New UAE law: Up to Dh20,000 fine for parents who skip kids' mandatory vaccinations",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/new-uae-law-fine-parents-skip-kids-mandatory-vaccinations",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-30T03:01:07.544Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "8ecaca294626be40d85636957c3d94c159eed8a810b6eda3e028fe243a78ee06",
+      "title": "New UAE law: Up to Dh20,000 fine for parents who skip kids' mandatory vaccinations",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/new-uae-law-fine-parents-skip-kids-mandatory-vaccinations",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2026-12-30T03:01:10.059Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

@@ -65438,6 +65438,24 @@
       "processedDate": "2026-12-30T15:53:10.394Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "d13e565cbd1ee4ed605f831d4bd1765181fe85e9cb0f1e5d2ca0506929d815e9",
+      "title": "Jaipur child abuse case: American national sent to 3 more days of police remand",
+      "sourceUrl": "https://gulfnews.com/world/asia/india/jaipur-child-abuse-case-american-national-sent-to-3-more-days-of-police-remand-1.500801014",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-30T18:31:06.381Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "0eb15922b72ca9a45a422efd16aec4f42d9a039817c9fda2d8edb0ae4721f0f6",
+      "title": "JNU student found dead in Barak Hostel room as police investigate head injury",
+      "sourceUrl": "https://gulfnews.com/world/asia/india/jnu-student-found-dead-in-barak-hostel-room-as-police-investigate-head-injury-1.500801010",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-30T18:31:08.563Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

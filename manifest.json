@@ -65366,6 +65366,24 @@
       "processedDate": "2026-12-30T07:15:50.533Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "940f6b05b38516abe54ad6aa1d5a6fa2c96da608f4e869c9227128fe40c0f7aa",
+      "title": "UAE law sets fines of up to Dh20,000 for skipping child vaccines, life term for deliberate fatal infection",
+      "sourceUrl": "https://gulfnews.com/uae/health/uae-law-sets-fines-of-up-to-dh20000-for-skipping-child-vaccines-life-term-for-deliberate-fatal-infection-1.500800310",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-30T08:00:59.220Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "30c2e8c53cce89654e25414298bf8296891c4abb95c52fa25ca850599a26aa93",
+      "title": "UAE opens higher education data to public: Admissions, graduates and enrolment figures",
+      "sourceUrl": "https://gulfnews.com/uae/government/uae-opens-higher-education-data-to-public-admissions-graduates-and-enrolment-figures-1.500800324",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-30T08:01:03.097Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

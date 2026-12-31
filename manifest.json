@@ -65501,6 +65501,24 @@
       "processedDate": "2026-12-31T03:01:07.999Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "abed5899c9f14f0dc54fff24778d527001a37fa9a820b03ee247f46c95228966",
+      "title": "Guterres pays tribute to Unifil peacekeepers as mission’s mandate ends",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-unifil-peacekeepers-as-missions-mandate-ends/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-31T04:15:43.845Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "fa416e02029402bd53d63a1a2fdaf9577ea2e35ab84b217bcdf1797be8abb35a",
+      "title": "Guterres pays tribute to peacekeepers as UN ends Lebanon mission after nearly 50 years",
+      "sourceUrl": "https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-peacekeepers-as-un-ends-lebanon-mission-after-nearly-50-years/",
+      "sourceName": "The National",
+      "processedDate": "2026-12-31T04:15:46.369Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

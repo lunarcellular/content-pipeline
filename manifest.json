@@ -65582,6 +65582,24 @@
       "processedDate": "2026-12-31T12:00:56.068Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "b2663e295a905847a5bc0228492b2a565172c2cf95a8165bce7d1553bbf1c42e",
+      "title": "Lulu targets university students",
+      "sourceUrl": "https://gulfnews.com/gn-focus/company-news/lulu-targets-university-students-1.500801759",
+      "sourceName": "Gulf News",
+      "processedDate": "2026-12-31T12:45:48.716Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "2a36cf4100bd4435ca78b2f554d6ff0aa22d116d6fc8e2f27ef7d19f652e3c3b",
+      "title": "Margot Robbie may lead next 'Pirates of the Caribbean' film",
+      "sourceUrl": "https://www.khaleejtimes.com/entertainment/margot-robbie-pirates-of-the-caribbean-6-johnny-depp-return",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2026-12-31T12:45:50.885Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

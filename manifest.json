@@ -65699,6 +65699,15 @@
       "processedDate": "2027-01-01T11:15:40.254Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "48266f7e8e5e50e4d8c56c4afc08060904f16a124bbe80f52d9540611d33578b",
+      "title": "Gaza strikes kill 15, including two children, in one day",
+      "sourceUrl": "https://gulfnews.com/world/mena/gaza-strikes-kill-15-including-two-children-in-one-day-1.500802360",
+      "sourceName": "Gulf News",
+      "processedDate": "2027-01-01T14:30:49.257Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

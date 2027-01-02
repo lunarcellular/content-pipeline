@@ -65960,6 +65960,15 @@
       "processedDate": "2027-01-02T12:31:46.390Z",
       "relevant": true,
       "outputFile": "output/2027-01-02-uae-schools-distance-learning.md"
+    },
+    {
+      "urlHash": "d3d30e30505397f800ef7092d08338228b458ca99dd89e309aab00f20e604674",
+      "title": "Dubai schools switch to distance learning: Attendance, exams and online class rules explained",
+      "sourceUrl": "https://gulfnews.com/living-in-uae/education/dubai-schools-distance-learning-guide-for-parents-1.500803506",
+      "sourceName": "Gulf News",
+      "processedDate": "2027-01-02T12:46:15.613Z",
+      "relevant": true,
+      "outputFile": "output/2027-01-02-dubai-schools-distance-learning.md"
     }
   ]
 }

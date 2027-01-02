@@ -65735,6 +65735,42 @@
       "processedDate": "2027-01-01T18:15:41.175Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "0636f7e2addc6566093e76471e81cfe7acfc532bdb34c8386e8990384c594405",
+      "title": "UAE schools in 2027: What’s changing for students?",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/schools-and-parents/whats-changing-uae-students-2027",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2027-01-02T02:42:45.694Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "944fcb4b131b5629d9a6df9600173089e29736d9b68936e53eed5cd4531c07e2",
+      "title": "UAE healthcare in 2026: Faster sick leave approvals, dental checks for KG students",
+      "sourceUrl": "https://www.khaleejtimes.com/lifestyle/health/uae-healthcare-2026-key-developments",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2027-01-02T02:42:48.152Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "0636f7e2addc6566093e76471e81cfe7acfc532bdb34c8386e8990384c594405",
+      "title": "UAE schools in 2027: What’s changing for students?",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/schools-and-parents/whats-changing-uae-students-2027",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2027-01-02T02:42:50.501Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "944fcb4b131b5629d9a6df9600173089e29736d9b68936e53eed5cd4531c07e2",
+      "title": "UAE healthcare in 2026: Faster sick leave approvals, dental checks for KG students",
+      "sourceUrl": "https://www.khaleejtimes.com/lifestyle/health/uae-healthcare-2026-key-developments",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2027-01-02T02:42:52.776Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

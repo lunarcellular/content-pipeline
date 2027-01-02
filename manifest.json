@@ -65861,6 +65861,51 @@
       "processedDate": "2027-01-02T11:15:46.487Z",
       "relevant": true,
       "outputFile": null
+    },
+    {
+      "urlHash": "8c7c00aecb23e232662125e2304c0b742eeedf22af8089129f9393d9a990c8af",
+      "title": "Dubai private schools move to distance learning from January 4, KHDA confirms",
+      "sourceUrl": "https://gulfnews.com/uae/education/dubai-private-schools-move-to-distance-learning-from-january-4-khda-confirms-1.500803464",
+      "sourceName": "Gulf News",
+      "processedDate": "2027-01-02T11:46:32.514Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "c7d08c0d252a03743152e915823cd6ca17834c6aaa3b083ac0cf0c3ac132258e",
+      "title": "Dubai private schools move to distance learning from January 4, KHDA confirms - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkJOaU1RT3hJLWNoRWtTc3hTQ2ZWeFdmRWxKd1UzZWZ1UUtXZmE3U3lnQ3hCakM1R3F2Mnp1b3AtNDJsTldxaWtZSzZVak5NcFZTM19sbjdMMmVVam9ZcDFVSmg2cHdzSjJSTkwzT1ZBZkQyZXB4NmF3b3NlYnZnWG8xY0gzVmlKSE95Z0VqWURWcWtFT3ZyVzBhMG9YOGxjV2xwUUJjaEFXdkVidEdoNXlFQUozcmlJLUpjUDU2OF_SAdMBQVVfeXFMTkQ3RURIOUV6VnhpN0JOZjNFVVV5c21QNFkyMl8tODE0aVAybkJOVDJHdkJvVWlZZGhSU1N0dkFZdlNFaGp1QmNUV2g3dUM1ZDBSeTMxbmFxZy1DSG9QVGRlazVfSWZfQmxkUUhhLXhfYzZobklLc01ZUWQtY3RzMFdLdGlLT1cxNGVaalVhaUtxdVJoYm90NThqRXF1WGNyWFVHdUlCRHQxU1dpT0FXZHFrNVAzck5CalhpSlhZYWxSejdvMFVqSXlOWERhM0U5WXVIUQ?oc=5",
+      "sourceName": "Gulf News Schools (via Google News)",
+      "processedDate": "2027-01-02T11:46:43.750Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "c7d08c0d252a03743152e915823cd6ca17834c6aaa3b083ac0cf0c3ac132258e",
+      "title": "Dubai private schools move to distance learning from January 4, KHDA confirms - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkJOaU1RT3hJLWNoRWtTc3hTQ2ZWeFdmRWxKd1UzZWZ1UUtXZmE3U3lnQ3hCakM1R3F2Mnp1b3AtNDJsTldxaWtZSzZVak5NcFZTM19sbjdMMmVVam9ZcDFVSmg2cHdzSjJSTkwzT1ZBZkQyZXB4NmF3b3NlYnZnWG8xY0gzVmlKSE95Z0VqWURWcWtFT3ZyVzBhMG9YOGxjV2xwUUJjaEFXdkVidEdoNXlFQUozcmlJLUpjUDU2OF_SAdMBQVVfeXFMTkQ3RURIOUV6VnhpN0JOZjNFVVV5c21QNFkyMl8tODE0aVAybkJOVDJHdkJvVWlZZGhSU1N0dkFZdlNFaGp1QmNUV2g3dUM1ZDBSeTMxbmFxZy1DSG9QVGRlazVfSWZfQmxkUUhhLXhfYzZobklLc01ZUWQtY3RzMFdLdGlLT1cxNGVaalVhaUtxdVJoYm90NThqRXF1WGNyWFVHdUlCRHQxU1dpT0FXZHFrNVAzck5CalhpSlhZYWxSejdvMFVqSXlOWERhM0U5WXVIUQ?oc=5",
+      "sourceName": "Gulf News KHDA (via Google News)",
+      "processedDate": "2027-01-02T11:46:54.869Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "2d6a83ad7860200469c094d5fd727e4fc0a74f704699eb837dc681cf439f9865",
+      "title": "UAE shifts to remote learning starting Jan 4; some Dubai attractions closed",
+      "sourceUrl": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-january-2-2027",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2027-01-02T11:47:05.003Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "70e90774761043f88ab923056d5c3ef5834e6b39e232b62731489f24136f1cf0",
+      "title": "UAE shifts schools, universities to distance learning from January 4",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/uae-schools-universities-distance-learning-january-4-2027",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2027-01-02T11:47:15.552Z",
+      "relevant": true,
+      "outputFile": null
     }
   ]
 }

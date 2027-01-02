@@ -65816,6 +65816,24 @@
       "processedDate": "2027-01-02T09:15:39.504Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "c5bcc3a9f7cee9d0fac23d1ff31c41e70a8cb7fbacebed5310affc658611b2d5",
+      "title": "Kuwait intercepts Iranian missiles: Flights cancelled, exams postponed",
+      "sourceUrl": "https://gulfnews.com/world/gulf/kuwait/kuwait-intercepts-iranian-missiles-flights-cancelled-exams-postponed-1.500803304",
+      "sourceName": "Gulf News",
+      "processedDate": "2027-01-02T09:30:48.913Z",
+      "relevant": false,
+      "outputFile": null
+    },
+    {
+      "urlHash": "afb3cec45d2baa617d2c26f06c97b6de6166e0da87e312fc44d6cd8c1adfba86",
+      "title": "UAE schools await instructions on return to classrooms amid renewed conflict",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-schools-await-instructions-on-return-to-classrooms-amid-renewed-conflict/",
+      "sourceName": "The National",
+      "processedDate": "2027-01-02T09:30:51.325Z",
+      "relevant": false,
+      "outputFile": null
     }
   ]
 }

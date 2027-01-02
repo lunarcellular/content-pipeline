@@ -65969,6 +65969,42 @@
       "processedDate": "2027-01-02T12:46:15.613Z",
       "relevant": true,
       "outputFile": "output/2027-01-02-dubai-schools-distance-learning.md"
+    },
+    {
+      "urlHash": "582b7d302f089ad4327c50dcd5d70972b158594e0b5d33f2360a881cac3f6637",
+      "title": "Dubai’s KHDA announces remote learning for schools and private universities from Jan 4",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/dubai-khda-remote-learning-schools-private-universities-jan-4",
+      "sourceName": "Khaleej Times",
+      "processedDate": "2027-01-02T13:16:13.579Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "c9f808fa007b10a98ffd936b773ab8f92192962d0f23dbccf3c8a0ca0ff8edac",
+      "title": "Dubai’s KHDA announces remote learning for schools and private universities from Jan 4 - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1FRY0tXRC11Q3VnaWxQRU95TUVpb0o0eWFVMFd4TTU0T2NaczBNeDlTalZ2V3EyMHdmb3ktZXY5TjJfa2xCOGk5Q09GaDZndHctd3RhMkVrVDRSRlVCSmFGNkRWODkyT1JtaEJxS1U3Z1pBblY5cnhnZktmVE9CMTlDUi04bEpZWHdydzR3ZkEtaUZrUUEwRVJR0gGiAUFVX3lxTE5LWXBBTG9ZX0VkVUtYa3RTVEdxUHFncGJKM1NxZ2h6cDA0RWg1YUxwMU1laGNzRmhFM01xNkR1dG1FbUdITXlrd3JyME91M19fdzVqWlgtQ0pla3JOTmMta0puMmhzOFQxWUxzd0tFaENmYWtMX3ZRb0M0MGRGX081Rkt2NzB1M3JWblQyeW40RzI2U3JwTEprTmg1ZkppMU5iZw?oc=5",
+      "sourceName": "Khaleej Times Education (via Google News)",
+      "processedDate": "2027-01-02T13:16:28.642Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "c9f808fa007b10a98ffd936b773ab8f92192962d0f23dbccf3c8a0ca0ff8edac",
+      "title": "Dubai’s KHDA announces remote learning for schools and private universities from Jan 4 - Khaleej Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1FRY0tXRC11Q3VnaWxQRU95TUVpb0o0eWFVMFd4TTU0T2NaczBNeDlTalZ2V3EyMHdmb3ktZXY5TjJfa2xCOGk5Q09GaDZndHctd3RhMkVrVDRSRlVCSmFGNkRWODkyT1JtaEJxS1U3Z1pBblY5cnhnZktmVE9CMTlDUi04bEpZWHdydzR3ZkEtaUZrUUEwRVJR0gGiAUFVX3lxTE5LWXBBTG9ZX0VkVUtYa3RTVEdxUHFncGJKM1NxZ2h6cDA0RWg1YUxwMU1laGNzRmhFM01xNkR1dG1FbUdITXlrd3JyME91M19fdzVqWlgtQ0pla3JOTmMta0puMmhzOFQxWUxzd0tFaENmYWtMX3ZRb0M0MGRGX081Rkt2NzB1M3JWblQyeW40RzI2U3JwTEprTmg1ZkppMU5iZw?oc=5",
+      "sourceName": "Khaleej Times Schools (via Google News)",
+      "processedDate": "2027-01-02T13:16:28.989Z",
+      "relevant": true,
+      "outputFile": null
+    },
+    {
+      "urlHash": "582b7d302f089ad4327c50dcd5d70972b158594e0b5d33f2360a881cac3f6637",
+      "title": "Dubai’s KHDA announces remote learning for schools and private universities from Jan 4",
+      "sourceUrl": "https://www.khaleejtimes.com/uae/dubai-khda-remote-learning-schools-private-universities-jan-4",
+      "sourceName": "Khaleej Times UAE",
+      "processedDate": "2027-01-02T13:16:43.112Z",
+      "relevant": true,
+      "outputFile": "output/2027-01-02-dubai-schools-distance-learning-january-2027.md"
     }
   ]
 }

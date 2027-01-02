@@ -65834,6 +65834,15 @@
       "processedDate": "2027-01-02T09:30:51.325Z",
       "relevant": false,
       "outputFile": null
+    },
+    {
+      "urlHash": "2dbe8492b6be0a2dd5db7db0fc3db3568517e564e4870349e8413170673bab40",
+      "title": "UAE announces distance learning from January 4 for schools and universities",
+      "sourceUrl": "https://gulfnews.com/uae/education/uae-announces-distance-learning-from-january-4-for-schools-universities-1.500803417",
+      "sourceName": "Gulf News",
+      "processedDate": "2027-01-02T11:01:21.472Z",
+      "relevant": true,
+      "outputFile": null
     }
   ]
 }
